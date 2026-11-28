@@ -497,6 +497,17 @@ def _redact_url(url):
     return re.sub(r"api_key=[^&\s\"']*", "api_key=<redacted>", url)
 
 
+def _short_text_detail(body_text):
+    """把错误页正文压成一句纯文本摘要：HTML 标签全部去掉、实体解码、
+    空白压平、最多 120 字。Akamai 之类反爬页的整页 HTML 绝不进报错文本
+    （status.json 的 error 字段会被面板原文展示，见 2026-11-28 ICI 403
+    整页 HTML 被原样贴上页面的事故）。"""
+    text = re.sub(r"<[^>]*>", " ", body_text or "")
+    text = html.unescape(text)
+    text = " ".join(text.split())
+    return text[:120]
+
+
 def http_request(url, method="GET", headers=None, data=None, timeout=HTTP_TIMEOUT,
                  cookies=False):
     """带重试的 HTTP 请求。返回 (status, body_bytes)。
@@ -534,8 +545,10 @@ def http_request(url, method="GET", headers=None, data=None, timeout=HTTP_TIMEOU
                 return resp.status, decoded
         except urllib.error.HTTPError as exc:
             detail = exc.read()[:500].decode("utf-8", "replace") if exc.fp else ""
+            detail = _short_text_detail(detail)
+            suffix = f" :: {detail}" if detail else ""
             last_error = FetchError(
-                f"HTTP {exc.code} {_redact_url(url)} :: {detail}", status=exc.code
+                f"HTTP {exc.code} {_redact_url(url)}{suffix}", status=exc.code
             )
             if exc.code == 429 or exc.code >= 500:
                 if attempt < MAX_RETRIES:

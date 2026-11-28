@@ -2050,5 +2050,38 @@ class TestProbe(unittest.TestCase):
         self.assertFalse(result["tiers"][3]["available"])
 
 
+class TestHttpErrorDetail(unittest.TestCase):
+    def test_akamai_403_html_never_enters_error_text(self):
+        # 2026-11-28 事故回归：ICI 403 时 Akamai 整页 HTML 被原样写进
+        # status.json error，面板原文展示成一墙 HTML。修后报错只含状态码
+        # 与 URL 加一句纯文本摘要，不含任何 HTML 标签。
+        import io
+        import urllib.error
+
+        body = (
+            b"<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n"
+            b"<H1>Access Denied</H1>\n \nYou don't have permission to access "
+            b"\"http&#58;&#47;&#47;www&#46;ici&#46;org&#47;research&#47;stats&#47;flows\" "
+            b"on this server.<P>\nReference&#32;&#35;18&#46;ab2b3417&#46;1795859006&#46;26e8fb9\n"
+            b"<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;ab2b3417&#46;1795859006&#46;26e8fb9</P>\n"
+            b"</BODY>\n</HTML>"
+        )
+        err = urllib.error.HTTPError(
+            "https://www.ici.org/research/stats/flows", 403, "Forbidden", {},
+            io.BytesIO(body),
+        )
+        with mock.patch.object(fetch_all.urllib.request, "urlopen", side_effect=err):
+            with self.assertRaises(FetchError) as ctx:
+                fetch_all.http_request("https://www.ici.org/research/stats/flows")
+        msg = str(ctx.exception)
+        self.assertIn("HTTP 403", msg)
+        self.assertIn("https://www.ici.org/research/stats/flows", msg)
+        self.assertNotIn("<HTML>", msg)
+        self.assertNotIn("<TITLE>", msg)
+        self.assertNotIn("<BODY>", msg)
+        self.assertNotIn("<H1>", msg)
+        self.assertLessEqual(len(msg), 250)
+
+
 if __name__ == "__main__":
     unittest.main()
