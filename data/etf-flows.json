@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "TickerInside / 自算（BlackRock、SSGA、VanEck 发行商文件；新浪 QQQ/VOO 份额、SOXX/TLT/IBIT 交叉核对） / Farside（BTC/ETH ETF）",
   "source_url": "https://tickerinside.com/api/v1/etf-flows/series.json",
-  "fetched_at_utc": "2026-11-29T03:30:12Z",
+  "fetched_at_utc": "2026-11-29T21:09:19Z",
   "status": "live",
   "attribution": {
     "credit": "TickerInside",
@@ -20,14 +20,14 @@
   "tracked": [
     {
       "ticker": "SOXX",
-      "date_et": "2026-11-11",
-      "daily_flow_usd_100m": 10.6556,
-      "aum_usd_100m": 327.2407,
-      "pct_of_aum": 3.2562,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": -7.7393,
+      "aum_usd_100m": 369.8956,
+      "pct_of_aum": -2.0923,
       "flag_over_5pct": false,
-      "source": "tickerinside",
-      "as_of_date": "2026-11-11",
-      "status": "stale",
+      "source": "selfcalc-blackrock",
+      "as_of_date": "2026-11-27",
+      "status": "live",
       "daily": [
         {
           "date": "2026-10-14",
@@ -128,9 +128,14 @@
           "date": "2026-11-25",
           "flow_usd_100m": -8.0854,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": -7.7393,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "pct 按快照日总资产现算（快照截至 2026-11-25，流量日 2026-11-11）。自算首日无流量，暂显示 TickerInside 旧数。；新浪交叉核对盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "来源切换：TickerInside 滞后超 3 个交易日，改用自算备用。；新浪交叉核对盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
     },
     {
       "ticker": "SMH",
@@ -1152,22 +1157,27 @@
     },
     {
       "ticker": "TLT",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 496.0262,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 0.8111,
+      "aum_usd_100m": 489.5499,
+      "pct_of_aum": 0.1657,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
+      "as_of_date": "2026-11-27",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-25",
           "flow_usd_100m": 2.1402,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 0.8111,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "新浪交叉核对盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
     },
     {
       "ticker": "GLD",
@@ -1286,107 +1296,155 @@
     },
     {
       "ticker": "IWM",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 748.0481,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": -3.5551,
+      "aum_usd_100m": 760.3872,
+      "pct_of_aum": -0.4675,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": -3.5551,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "IVV",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 8339.5281,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 5.8551,
+      "aum_usd_100m": 8478.4925,
+      "pct_of_aum": 0.0691,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 5.8551,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "AGG",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 1392.7514,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 0.0,
+      "aum_usd_100m": 1388.6022,
+      "pct_of_aum": 0.0,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 0.0,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "LQD",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 335.4626,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 4.2337,
+      "aum_usd_100m": 333.6387,
+      "pct_of_aum": 1.269,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 4.2337,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "HYG",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 171.4619,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 1.8589,
+      "aum_usd_100m": 174.0419,
+      "pct_of_aum": 1.0681,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 1.8589,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "IEF",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 457.2242,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 0.0917,
+      "aum_usd_100m": 455.7714,
+      "pct_of_aum": 0.0201,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 0.0917,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "EFA",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 730.6264,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 0.0,
+      "aum_usd_100m": 748.4778,
+      "pct_of_aum": 0.0,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 0.0,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "EEM",
-      "date_et": "2026-11-25",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 259.6348,
-      "pct_of_aum": null,
+      "date_et": "2026-11-27",
+      "daily_flow_usd_100m": 0.2601,
+      "aum_usd_100m": 268.441,
+      "pct_of_aum": 0.0969,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-11-25",
-      "status": "unmeasured",
-      "daily": [],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "as_of_date": "2026-11-27",
+      "status": "live",
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "flow_usd_100m": 0.2601,
+          "source": "selfcalc-blackrock"
+        }
+      ],
+      "note": ""
     },
     {
       "ticker": "FBTC",
