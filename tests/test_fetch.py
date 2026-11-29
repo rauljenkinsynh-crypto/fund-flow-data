@@ -2083,5 +2083,100 @@ class TestHttpErrorDetail(unittest.TestCase):
         self.assertLessEqual(len(msg), 250)
 
 
+class TestIciPlaywrightFallback(unittest.TestCase):
+    def _fake_pw_by_url(self):
+        def fake_pw(url):
+            if url.endswith("combined_flows") or url.endswith("etf_flows"):
+                return load_fixture("ici_flows.html")
+            if url.endswith("/flows"):
+                return load_fixture("ici_flows.html")
+            if url.endswith("/mmf"):
+                return load_fixture("ici_mmf.html")
+            raise FetchError("no fixture for " + url)
+        return fake_pw
+
+    def test_fetch_ici_falls_back_to_playwright_on_403(self):
+        # urllib 四页全 403 时，真浏览器回退取到页，四页 18 行全出。
+        def fake_http(url, **kw):
+            raise FetchError("HTTP 403 " + url, status=403)
+        with mock.patch.object(fetch_all, "http_request", side_effect=fake_http):
+            with mock.patch.object(
+                fetch_all, "_fetch_page_via_playwright",
+                side_effect=self._fake_pw_by_url(),
+            ):
+                payload = fetch_all.fetch_ici()
+        self.assertEqual(len(payload["rows"]), 18)
+
+    def test_playwright_missing_keeps_original_error(self):
+        # 回退环境没装 Playwright：保留原始 403 报错，不崩、不编数。
+        def fake_http(url, **kw):
+            raise FetchError("HTTP 403 " + url, status=403)
+        with mock.patch.object(fetch_all, "http_request", side_effect=fake_http):
+            with mock.patch.dict(
+                sys.modules, {"playwright": None, "playwright.sync_api": None}
+            ):
+                with self.assertRaises(FetchError) as ctx:
+                    fetch_all.fetch_ici()
+        msg = str(ctx.exception)
+        self.assertIn("HTTP 403", msg)
+        self.assertIn("Playwright 未安装", msg)
+
+    def test_playwright_also_fails_records_both(self):
+        # 浏览器回退也失败：报错同时留原始 403 与回退失败原因。
+        def fake_http(url, **kw):
+            raise FetchError("HTTP 403 " + url, status=403)
+        with mock.patch.object(fetch_all, "http_request", side_effect=fake_http):
+            with mock.patch.object(
+                fetch_all, "_fetch_page_via_playwright",
+                side_effect=FetchError("Playwright 取页失败 https://www.ici.org/research/stats/flows：Timeout"),
+            ):
+                with self.assertRaises(FetchError) as ctx:
+                    fetch_all.fetch_ici()
+        msg = str(ctx.exception)
+        self.assertIn("HTTP 403", msg)
+        self.assertIn("浏览器回退也失败", msg)
+
+    def test_non_403_does_not_use_playwright(self):
+        # 非 403 错误不触发浏览器回退（省时间、少折腾）。
+        def fake_http(url, **kw):
+            raise FetchError("HTTP 500 " + url, status=500)
+        with mock.patch.object(fetch_all, "http_request", side_effect=fake_http):
+            with mock.patch.object(
+                fetch_all, "_fetch_page_via_playwright"
+            ) as fake_pw:
+                with self.assertRaises(FetchError) as ctx:
+                    fetch_all.fetch_ici()
+        fake_pw.assert_not_called()
+        self.assertIn("HTTP 500", str(ctx.exception))
+
+    def test_playwright_helper_returns_page_html(self):
+        # helper 本身：替身浏览器返回的 HTML 原样交回，并关了浏览器。
+        page = mock.MagicMock()
+        page.content.return_value = "<html><body><table></table></body></html>"
+        browser = mock.MagicMock()
+        browser.new_page.return_value = page
+        pw = mock.MagicMock()
+        pw.chromium.launch.return_value = browser
+        cm = mock.MagicMock()
+        cm.__enter__.return_value = pw
+        cm.__exit__.return_value = False
+        sync_api = mock.MagicMock()
+        sync_api.sync_playwright.return_value = cm
+        with mock.patch.dict(
+            sys.modules,
+            {"playwright": mock.MagicMock(), "playwright.sync_api": sync_api},
+        ):
+            out = fetch_all._fetch_page_via_playwright(
+                "https://www.ici.org/research/stats/flows"
+            )
+        self.assertEqual(out, "<html><body><table></table></body></html>")
+        page.goto.assert_called_once()
+        self.assertEqual(
+            page.goto.call_args[0][0],
+            "https://www.ici.org/research/stats/flows",
+        )
+        browser.close.assert_called_once()
+
+
 if __name__ == "__main__":
     unittest.main()

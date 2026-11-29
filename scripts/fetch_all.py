@@ -508,6 +508,38 @@ def _short_text_detail(body_text):
     return text[:120]
 
 
+def _fetch_page_via_playwright(url, timeout_ms=30000):
+    """用真浏览器（Playwright + Chromium）取一页，返回 HTML 文本。
+
+    只在 urllib 被反爬挡（403）时作回退：Akamai 按出口 IP 拦机房 IP，
+    urllib 的头再全也没用（2026-11-28 实测：同一套头沙箱 200、
+    Actions 403）；真浏览器会执行 JS 挑战，有机会过去。
+    Playwright 未安装或浏览器失败时抛 FetchError，调用方保留原报错。
+    workflow 里已装 playwright + chromium（fund-flow-fetch.yml）。
+    """
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError as exc:
+        raise FetchError(f"Playwright 未安装，浏览器回退不可用：{exc}")
+    try:
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch()
+            try:
+                page = browser.new_page()
+                page.goto(url, timeout=timeout_ms, wait_until="domcontentloaded")
+                try:
+                    page.wait_for_selector("table", timeout=15000)
+                except Exception:
+                    pass  # 没等到表也继续，解析层会判有没有数
+                return page.content()
+            finally:
+                browser.close()
+    except FetchError:
+        raise
+    except Exception as exc:
+        raise FetchError(f"Playwright 取页失败 {url}：{str(exc)[:200]}")
+
+
 def http_request(url, method="GET", headers=None, data=None, timeout=HTTP_TIMEOUT,
                  cookies=False):
     """带重试的 HTTP 请求。返回 (status, body_bytes)。
@@ -2171,7 +2203,19 @@ def fetch_ici():
         try:
             _, body = http_request(url)
             parsed = parser(body.decode("utf-8", "replace"), report)
-        except (FetchError, SchemaError) as exc:
+        except FetchError as exc:
+            # urllib 被反爬挡（403）时，用真浏览器再试一次；其他错误不重试。
+            if getattr(exc, "status", None) == 403:
+                try:
+                    html_text = _fetch_page_via_playwright(url)
+                    parsed = parser(html_text, report)
+                except (FetchError, SchemaError) as exc2:
+                    errors.append(f"{report}（{url}）：{exc}；浏览器回退也失败：{exc2}")
+                    continue
+            else:
+                errors.append(f"{report}（{url}）：{exc}")
+                continue
+        except SchemaError as exc:
             errors.append(f"{report}（{url}）：{exc}")
             continue
         for date in parsed["dates"]:
