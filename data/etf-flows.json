@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "TickerInside / 自算（BlackRock、SSGA、VanEck 发行商文件；新浪 QQQ/VOO 份额、SOXX/TLT/IBIT 交叉核对） / Farside（BTC/ETH ETF）",
   "source_url": "https://tickerinside.com/api/v1/etf-flows/series.json",
-  "fetched_at_utc": "2026-11-28T09:43:55Z",
+  "fetched_at_utc": "2026-11-29T03:30:12Z",
   "status": "live",
   "attribution": {
     "credit": "TickerInside",
@@ -130,18 +130,18 @@
           "source": "selfcalc-blackrock"
         }
       ],
-      "note": "pct 按快照日总资产现算（快照截至 2026-11-25，流量日 2026-11-11）。自算首日无流量，暂显示 TickerInside 旧数。；新浪交叉核对盘中跳过快照（当前美东 04:43 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "pct 按快照日总资产现算（快照截至 2026-11-25，流量日 2026-11-11）。自算首日无流量，暂显示 TickerInside 旧数。；新浪交叉核对盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
     },
     {
       "ticker": "SMH",
       "date_et": "2026-11-27",
-      "daily_flow_usd_100m": 3.0743,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 587.8291,
-      "pct_of_aum": 0.523,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-vaneck",
       "as_of_date": "2026-11-27",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-25",
@@ -154,7 +154,7 @@
           "source": "selfcalc-vaneck"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-11-27 ≤ 上日 2026-11-27），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "VOO",
@@ -167,7 +167,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "新浪盘中跳过快照（当前美东 04:43 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "新浪盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "SPY",
@@ -289,7 +289,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "新浪盘中跳过快照（当前美东 04:43 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "新浪盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IBIT",
@@ -603,7 +603,7 @@
           "source": "farside"
         }
       ],
-      "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 04:43 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
     },
     {
       "ticker": "XLP",
@@ -1167,18 +1167,18 @@
           "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 04:43 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（美东时间 Nov 27 01:00PM EST 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
     },
     {
       "ticker": "GLD",
       "date_et": "2026-11-27",
-      "daily_flow_usd_100m": 0.0,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 1200.7265,
-      "pct_of_aum": 0.0,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-11-27",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-25",
@@ -1191,7 +1191,7 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-11-27 ≤ 上日 2026-11-27），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLB",
@@ -1204,7 +1204,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLC",
@@ -1217,7 +1217,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLF",
@@ -1230,7 +1230,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLI",
@@ -1243,7 +1243,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLRE",
@@ -1256,7 +1256,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLY",
@@ -1269,7 +1269,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "DIA",
@@ -1282,7 +1282,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IWM",
@@ -1295,7 +1295,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IVV",
@@ -1308,7 +1308,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "AGG",
@@ -1321,7 +1321,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "LQD",
@@ -1334,7 +1334,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "HYG",
@@ -1347,7 +1347,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IEF",
@@ -1360,7 +1360,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "EFA",
@@ -1373,7 +1373,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "EEM",
@@ -1386,7 +1386,7 @@
       "as_of_date": "2026-11-25",
       "status": "unmeasured",
       "daily": [],
-      "note": "首日快照：无昨日份额，流量记 null（向前累积，不补历史）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "快照日期未前进（今日 2026-11-25 ≤ 上日 2026-11-25），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "FBTC",
@@ -8298,7 +8298,7 @@
     }
   ],
   "notes": [
-    "TickerInside 最新收盘日 2026-11-11，滞后约 12 个交易日（截至 2026-11-28）。",
+    "TickerInside 最新收盘日 2026-11-11，滞后约 12 个交易日（截至 2026-11-29）。",
     "滞后超 3 个交易日，7 只主路标的自动切自算备用并标注来源切换。",
     "SOXX 2026-11-10 在 TickerInside 为 null（未测得；该日单日 −$41.3 亿为种子数），面板须用种子数展示该日标红。",
     "monthly_bond_etf_usd_100m 7100.0 为种子值（10 月债券 ETF，暂无 live 路）。",
