@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-02T23:46:58Z",
+  "fetched_at": "2026-12-03T17:15:45Z",
   "sources": {
     "ici": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:19Z",
-      "last_ok": "2026-12-02T23:46:28Z"
+      "fetched_at": "2026-12-03T17:15:04Z",
+      "last_ok": "2026-12-03T17:15:09Z"
     },
     "farside-btc": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:28Z",
-      "last_ok": "2026-12-02T23:46:30Z"
+      "fetched_at": "2026-12-03T17:15:09Z",
+      "last_ok": "2026-12-03T17:15:11Z"
     },
     "farside-eth": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:30Z",
-      "last_ok": "2026-12-02T23:46:31Z"
+      "fetched_at": "2026-12-03T17:15:11Z",
+      "last_ok": "2026-12-03T17:15:12Z"
     },
     "sosovalue-btc": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:32Z",
-      "last_ok": "2026-12-02T23:46:32Z",
+      "fetched_at": "2026-12-03T17:15:12Z",
+      "last_ok": "2026-12-03T17:15:13Z",
       "route": {
         "host": "openapi.sosovalue.com",
         "version": "v1",
@@ -34,8 +34,8 @@
     "sosovalue-eth": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:32Z",
-      "last_ok": "2026-12-02T23:46:32Z",
+      "fetched_at": "2026-12-03T17:15:13Z",
+      "last_ok": "2026-12-03T17:15:13Z",
       "route": {
         "host": "openapi.sosovalue.com",
         "version": "v1",
@@ -46,26 +46,26 @@
     "fred-dgs10": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:32Z",
-      "last_ok": "2026-12-02T23:46:33Z"
+      "fetched_at": "2026-12-03T17:15:13Z",
+      "last_ok": "2026-12-03T17:15:14Z"
     },
     "fred-credit": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:33Z",
-      "last_ok": "2026-12-02T23:46:35Z"
+      "fetched_at": "2026-12-03T17:15:14Z",
+      "last_ok": "2026-12-03T17:15:17Z"
     },
     "ai-chain": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:35Z",
-      "last_ok": "2026-12-02T23:46:39Z"
+      "fetched_at": "2026-12-03T17:15:17Z",
+      "last_ok": "2026-12-03T17:15:23Z"
     },
     "etf-flows": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-02T23:46:39Z",
-      "last_ok": "2026-12-02T23:46:58Z"
+      "fetched_at": "2026-12-03T17:15:23Z",
+      "last_ok": "2026-12-03T17:15:45Z"
     }
   },
   "notes": [

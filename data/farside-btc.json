@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T23:46:30Z",
+  "fetched_at": "2026-12-03T17:15:11Z",
   "source_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
   "rows": [
     {
@@ -12433,10 +12433,26 @@
     },
     {
       "date": "2026-12-02",
-      "total": 0.0,
+      "total": 190.2,
       "funds": {
-        "MSBT": 0.0
+        "IBIT": 221.5,
+        "FBTC": -16.9,
+        "BITB": -6.5,
+        "ARKB": 0.0,
+        "BTCO": 0.0,
+        "EZBC": 0.0,
+        "BRRR": 0.0,
+        "HODL": 0.0,
+        "BTCW": 0.0,
+        "MSBT": 0.0,
+        "GBTC": 0.0,
+        "BTC": -7.9
       }
+    },
+    {
+      "date": "2026-12-03",
+      "total": 0.0,
+      "funds": {}
     }
   ],
   "symbol": "BTC",

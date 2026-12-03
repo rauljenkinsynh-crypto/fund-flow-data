@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T23:46:39Z",
+  "fetched_at": "2026-12-03T17:15:23Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -2680,18 +2680,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2011-02-09",
+          "filing_date": "2009-11-04",
           "company": [
-            "MAD CATZ INTERACTIVE INC  (CIK 0001088162)"
+            "THQ INC  (CIK 0000865570)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2009-11-04",
+          "filing_date": "2011-02-09",
           "company": [
-            "THQ INC  (CIK 0000865570)"
+            "MAD CATZ INTERACTIVE INC  (CIK 0001088162)"
           ],
           "accession": null,
           "title": null
@@ -4417,7 +4417,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2017-08-22",
+          "filing_date": "2007-10-23",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4426,7 +4426,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2007-10-23",
+          "filing_date": "2017-08-22",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -5002,18 +5002,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2020-05-06",
+          "filing_date": "2009-01-29",
           "company": [
-            "MONMOUTH REAL ESTATE INVESTMENT CORP  (CIK 0000067625)"
+            "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2009-01-29",
+          "filing_date": "2020-05-06",
           "company": [
-            "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
+            "MONMOUTH REAL ESTATE INVESTMENT CORP  (CIK 0000067625)"
           ],
           "accession": null,
           "title": null
