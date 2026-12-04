@@ -39,12 +39,15 @@ from fetch_all import (  # noqa: E402
     decide_exit_code,
     detect_split,
     fetch_etf_flows,
+    fetch_etfiq,
     fetch_fred_credit,
     fetch_sosovalue,
     merge_daily_series,
     parse_blackrock_holdings_csv,
     parse_companyfacts_json,
     parse_edgar_search_json,
+    parse_etfiq_aggregates,
+    parse_etfiq_daily,
     parse_farside_html,
     parse_fred_json,
     parse_ici_flow_table,
@@ -2176,6 +2179,97 @@ class TestIciPlaywrightFallback(unittest.TestCase):
             "https://www.ici.org/research/stats/flows",
         )
         browser.close.assert_called_once()
+
+
+class TestEtfiq(unittest.TestCase):
+    def test_daily_parses(self):
+        parsed = parse_etfiq_daily(load_json_fixture("etfiq_daily.json"))
+        self.assertEqual(parsed["asOf"], "2026-12-02")
+        self.assertEqual(parsed["total"]["flowUsd"], 150)
+        self.assertEqual(parsed["total"]["inflowsUsd"], 250)
+        self.assertEqual(parsed["total"]["outflowsUsd"], -100)
+        self.assertEqual(parsed["fundsPublished"], 10)
+        self.assertEqual(parsed["fundsNotRead"], 2)
+        self.assertEqual(len(parsed["funds"]), 4)
+        self.assertEqual(parsed["funds"][0]["ticker"], "IVV")
+        self.assertEqual(parsed["funds"][0]["flowUsd"], -100)
+        self.assertEqual(parsed["funds"][0]["name"], "iShares Core S&P 500 ETF")
+        self.assertIsNone(parsed["funds"][2]["name"])  # fixture 里 AGG 无 name
+        # flowUsd 为 null 是正常状态（跨交易日），保留该只、记 null，不报错。
+        self.assertIsNone(parsed["funds"][3]["flowUsd"])
+        self.assertEqual(parsed["funds"][3]["status"], "spans-sessions")
+
+    def test_daily_bad_raises(self):
+        base = load_json_fixture("etfiq_daily.json")
+        bad = dict(base)
+        bad.pop("asOf")
+        with self.assertRaises(SchemaError):
+            parse_etfiq_daily(bad)
+        bad = dict(base)
+        bad["funds"] = []
+        with self.assertRaises(SchemaError):
+            parse_etfiq_daily(bad)
+        bad = json.loads(json.dumps(base))
+        bad["funds"][0].pop("flowUsd")
+        with self.assertRaises(SchemaError):
+            parse_etfiq_daily(bad)
+        bad = json.loads(json.dumps(base))
+        bad["total"].pop("flowUsd")
+        with self.assertRaises(SchemaError):
+            parse_etfiq_daily(bad)
+
+    def test_aggregates_parses(self):
+        parsed = parse_etfiq_aggregates(load_json_fixture("etfiq_aggregates.json"))
+        self.assertEqual(parsed["asOf"], "2026-12-02")
+        self.assertEqual(parsed["windows"]["1D"]["flowUsd"], 150)
+        self.assertEqual(parsed["windows"]["1D"]["fundsWithFlow"], 3)
+        self.assertEqual(parsed["windows"]["1W"]["flowAssetsPct"], 57.6)
+        self.assertEqual(parsed["windows"]["1M"]["days"], 21)
+        self.assertEqual(parsed["windows"]["1W"]["from"], "2026-11-25")
+
+    def test_aggregates_bad_raises(self):
+        bad = json.loads(json.dumps(load_json_fixture("etfiq_aggregates.json")))
+        bad["net"].pop("1W")
+        with self.assertRaises(SchemaError):
+            parse_etfiq_aggregates(bad)
+
+    def test_fetch_etfiq_mocked(self):
+        daily = load_json_fixture("etfiq_daily.json")
+        agg = load_json_fixture("etfiq_aggregates.json")
+        with mock.patch.object(
+            fetch_all, "get_json", side_effect=[daily, agg]
+        ):
+            payload = fetch_etfiq()
+        self.assertEqual(payload["asOf"], "2026-12-02")
+        self.assertEqual(payload["attribution"], "ETFIQ (etfiq.com)")
+        self.assertEqual(payload["daily"]["flowUsd"], 150)
+        self.assertEqual(payload["windows"]["1W"]["flowUsd"], 900)
+        self.assertEqual(payload["windows"]["1M"]["flowAssetsPct"], 57.1)
+        self.assertEqual(len(payload["funds"]), 4)
+        # 按 category 汇总：Stocks 三只合计 -50（含一只跨交易日、不计入流量合计），Bonds 一只 +200。
+        self.assertEqual(payload["byCategory"]["Stocks"]["funds"], 3)
+        self.assertEqual(payload["byCategory"]["Stocks"]["flowUsd"], -50)
+        self.assertEqual(payload["byCategory"]["Stocks"]["noDailyFlow"], 1)
+        self.assertEqual(payload["byCategory"]["Bonds"]["flowUsd"], 200)
+        self.assertNotIn("note", payload)  # 两文件截至日一致，无备注
+
+    def test_fetch_etfiq_mismatch_note(self):
+        daily = load_json_fixture("etfiq_daily.json")
+        agg = json.loads(json.dumps(load_json_fixture("etfiq_aggregates.json")))
+        agg["asOf"] = "2026-12-01"
+        with mock.patch.object(
+            fetch_all, "get_json", side_effect=[daily, agg]
+        ):
+            payload = fetch_etfiq()
+        self.assertIn("2026-12-02", payload["note"])
+        self.assertIn("2026-12-01", payload["note"])
+
+    def test_fetch_etfiq_daily_fails(self):
+        with mock.patch.object(
+            fetch_all, "get_json", side_effect=FetchError("断网")
+        ):
+            with self.assertRaises(FetchError):
+                fetch_etfiq()
 
 
 if __name__ == "__main__":

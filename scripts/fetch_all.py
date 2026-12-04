@@ -415,6 +415,7 @@ SOURCES = [
     "fred-credit",
     "ai-chain",
     "etf-flows",
+    "etfiq",
 ]
 
 
@@ -2338,6 +2339,188 @@ def _is_fresh(date_et, today):
     return trading_days_between(date_et, today) <= 2
 
 
+# ------------------------------------------------------------- ETFIQ -------
+ETFIQ_DAILY_URL = "https://etfiq.com/data/flows/daily/latest.json"
+ETFIQ_AGGREGATES_URL = "https://etfiq.com/data/flows/aggregates.json"
+ETFIQ_LICENSE = "Computed by ETFIQ. Free to use with attribution: ETFIQ (etfiq.com)."
+
+
+def _etfiq_num(obj, key, what):
+    value = obj.get(key)
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise SchemaError(f"ETFIQ {what} 字段 {key} 缺失或不是数字：{value!r}")
+    return value
+
+
+_MISSING = object()
+
+
+def parse_etfiq_daily(obj):
+    """解析 ETFIQ 日度流量文件（flows/daily/latest.json）。
+
+    返回精简结构：asOf、window、total（当日合计）、funds（逐只精简记录，
+    仅保留 ticker/name/issuer/category/flowUsd/startNetAssetsUsd/flowPct）。
+    结构不符一律 SchemaError，绝不猜数。
+    """
+    if not isinstance(obj, dict):
+        raise SchemaError("ETFIQ 日度文件不是 JSON 对象")
+    as_of = obj.get("asOf")
+    if not isinstance(as_of, str) or not as_of:
+        raise SchemaError("ETFIQ 日度文件缺 asOf")
+    total = obj.get("total")
+    if not isinstance(total, dict):
+        raise SchemaError("ETFIQ 日度文件缺 total")
+    funds_raw = obj.get("funds")
+    if not isinstance(funds_raw, list) or not funds_raw:
+        raise SchemaError("ETFIQ 日度文件 funds 为空或不是列表")
+    funds = []
+    for entry in funds_raw:
+        if not isinstance(entry, dict):
+            raise SchemaError("ETFIQ 日度 funds 含非对象条目")
+        ticker = entry.get("ticker")
+        if not isinstance(ticker, str) or not ticker:
+            raise SchemaError("ETFIQ 日度 funds 条目缺 ticker")
+        # flowUsd 为 null 是正常状态：份额数横跨多个交易日（spans-sessions）
+        # 或被暂扣复核（held），当日无法归属单日流量——保留该只、记 null，
+        # 不当作 0，更不因此丢掉整文件。字段整个缺失则是结构变了，报错。
+        flow_raw = entry.get("flowUsd", _MISSING)
+        if flow_raw is _MISSING:
+            raise SchemaError(f"ETFIQ 日度 funds[{ticker}] 缺 flowUsd 字段")
+        flow_value = (
+            None if flow_raw is None else _etfiq_num(entry, "flowUsd", f"funds[{ticker}]")
+        )
+        start_assets = entry.get("startNetAssetsUsd")
+        flow_pct = entry.get("flowPctOfStartNetAssets")
+        funds.append(
+            {
+                "ticker": ticker,
+                "name": entry.get("name") if isinstance(entry.get("name"), str) else None,
+                "issuer": entry.get("issuer") if isinstance(entry.get("issuer"), str) else None,
+                "category": entry.get("category") if isinstance(entry.get("category"), str) else None,
+                "status": entry.get("status") if isinstance(entry.get("status"), str) else None,
+                "flowUsd": flow_value,
+                "startNetAssetsUsd": (
+                    start_assets
+                    if isinstance(start_assets, (int, float)) and not isinstance(start_assets, bool)
+                    else None
+                ),
+                "flowPct": (
+                    flow_pct
+                    if isinstance(flow_pct, (int, float)) and not isinstance(flow_pct, bool)
+                    else None
+                ),
+            }
+        )
+    window = obj.get("window") or {}
+    published = obj.get("fundsPublished")
+    not_read = obj.get("fundsNotRead")
+    return {
+        "asOf": as_of,
+        "window": {
+            "from": window.get("from"),
+            "to": window.get("to"),
+            "days": window.get("days"),
+        },
+        "total": {
+            "funds": int(_etfiq_num(total, "funds", "total")),
+            "flowUsd": _etfiq_num(total, "flowUsd", "total"),
+            "inflowsUsd": _etfiq_num(total, "inflowsUsd", "total"),
+            "outflowsUsd": _etfiq_num(total, "outflowsUsd", "total"),
+            "startNetAssetsUsd": _etfiq_num(total, "startNetAssetsUsd", "total"),
+            "fundsIn": int(_etfiq_num(total, "fundsIn", "total")),
+            "fundsOut": int(_etfiq_num(total, "fundsOut", "total")),
+        },
+        "fundsPublished": published if isinstance(published, int) and not isinstance(published, bool) else None,
+        "fundsNotRead": not_read if isinstance(not_read, int) and not isinstance(not_read, bool) else None,
+        "funds": funds,
+    }
+
+
+def parse_etfiq_aggregates(obj):
+    """解析 ETFIQ 汇总文件（flows/aggregates.json）的 net 段。
+
+    只取 1D/1W/1M 三个窗口的合计与覆盖率（flowAssetsPct 为该窗口流量覆盖
+    的美股 ETF 资产占比）。结构不符一律 SchemaError。
+    """
+    if not isinstance(obj, dict):
+        raise SchemaError("ETFIQ 汇总文件不是 JSON 对象")
+    as_of = obj.get("asOf")
+    if not isinstance(as_of, str) or not as_of:
+        raise SchemaError("ETFIQ 汇总文件缺 asOf")
+    net = obj.get("net")
+    if not isinstance(net, dict):
+        raise SchemaError("ETFIQ 汇总文件缺 net")
+    wdates = obj.get("windows") or {}
+    windows = {}
+    for key in ("1D", "1W", "1M"):
+        entry = net.get(key)
+        if not isinstance(entry, dict):
+            raise SchemaError(f"ETFIQ 汇总文件缺 net.{key}")
+        dates = wdates.get(key) or {}
+        windows[key] = {
+            "from": dates.get("from"),
+            "to": dates.get("to"),
+            "days": dates.get("days"),
+            "flowUsd": _etfiq_num(entry, "flow", f"net.{key}"),
+            "fundsWithFlow": int(_etfiq_num(entry, "withFlow", f"net.{key}")),
+            "fundsTotal": int(_etfiq_num(entry, "funds", f"net.{key}")),
+            "flowAssetsUsd": _etfiq_num(entry, "flowAssets", f"net.{key}"),
+            "flowAssetsPct": _etfiq_num(entry, "flowAssetsPct", f"net.{key}"),
+            "startAssetsUsd": _etfiq_num(entry, "startAssets", f"net.{key}"),
+        }
+    return {"asOf": as_of, "windows": windows}
+
+
+def fetch_etfiq():
+    """ETFIQ 日度 ETF 流量（免费 JSON，无 key，署名使用）。
+
+    两文件：daily/latest.json（逐只当日流量）+ aggregates.json（1D/1W/1M
+    汇总与覆盖率）。任一文件失败则整源失败，保留上一次的好文件。
+    注意：日度总数只覆盖有日度份额数的基金（1 日约 31% 资产），且 VOO/SPY
+    不在日度表里——不得当作全市场总数；只作广度补充与交叉验证。
+    """
+    daily = parse_etfiq_daily(get_json(ETFIQ_DAILY_URL))
+    agg = parse_etfiq_aggregates(get_json(ETFIQ_AGGREGATES_URL))
+    by_category = {}
+    for fund in daily["funds"]:
+        cat = fund.get("category") or "Unknown"
+        bucket = by_category.setdefault(
+            cat, {"funds": 0, "flowUsd": 0, "inflowsUsd": 0, "outflowsUsd": 0, "noDailyFlow": 0}
+        )
+        bucket["funds"] += 1
+        if fund["flowUsd"] is None:
+            # 跨交易日/暂扣复核的只：不计入当日流量合计，只计数。
+            bucket["noDailyFlow"] += 1
+            continue
+        bucket["flowUsd"] += fund["flowUsd"]
+        if fund["flowUsd"] > 0:
+            bucket["inflowsUsd"] += fund["flowUsd"]
+        elif fund["flowUsd"] < 0:
+            bucket["outflowsUsd"] += fund["flowUsd"]
+    payload = {
+        "fetched_at": utcnow_iso(),
+        "source_url": ETFIQ_DAILY_URL,
+        "aggregates_url": ETFIQ_AGGREGATES_URL,
+        "license": ETFIQ_LICENSE,
+        "attribution": "ETFIQ (etfiq.com)",
+        "asOf": daily["asOf"],
+        "aggregatesAsOf": agg["asOf"],
+        "daily": daily["total"],
+        "dailyWindow": daily["window"],
+        "fundsPublished": daily["fundsPublished"],
+        "fundsNotRead": daily["fundsNotRead"],
+        "windows": agg["windows"],
+        "byCategory": by_category,
+        "funds": daily["funds"],
+    }
+    if agg["asOf"] != daily["asOf"]:
+        payload["note"] = (
+            "daily 与 aggregates 截至日不一致："
+            f"{daily['asOf']} vs {agg['asOf']}（各窗口仍按自身截至日展示）"
+        )
+    return payload
+
+
 def fetch_etf_flows(out_dir=None, today=None):
     """ETF 流量：TickerInside 7 只 + 发行商文件自算 + 新浪 QQQ/VOO 份额
     + 新浪 SOXX/TLT/IBIT 份额交叉核对 + Farside BTC/ETH ETF。
@@ -3006,6 +3189,7 @@ FETCHERS = {
     "fred-credit": (fetch_fred_credit, "fred-credit.json"),
     "ai-chain": (fetch_ai_chain, "ai-chain.json"),
     "etf-flows": (fetch_etf_flows, "etf-flows.json"),
+    "etfiq": (fetch_etfiq, "etfiq.json"),
 }
 
 
@@ -3099,6 +3283,8 @@ def run_fetch(selected, out_dir):
             "etf-flows 已接入（TickerInside + 发行商文件自算 + Farside IBIT）；"
             "ETF.com 本身仍未配置（无公开 API），不作为取数源。",
             "SoSoValue 各 symbol 的 route 字段记录本次实际走通的主机 + 版本（v1 优先、v2 备选）。",
+            "ETFIQ 免费使用须署名（ETFIQ etfiq.com）；其日度总数只覆盖有日度份额数的基金"
+            "（1 日约 31% 资产），VOO/SPY 不在日度表里，不得当作全市场总数，只作广度补充与交叉验证。",
             "Actions 出口能否绕过反爬墙未验证，首次实测结果以本文件为准。",
         ],
     }

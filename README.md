@@ -94,6 +94,7 @@ github-actions/
 | AI 资金链 | `data/ai-chain.json` | EDGAR companyfacts（6 家：CRWV/ORCL/MSFT/GOOGL/META/AMZN，CIK 以 `EDGAR_CIK_BY_TICKER` 硬编码为准，ticker 动态解析只作备用）+ 全文检索兜底发债事件 | 解析逻辑已离线测；**未验证**：联网实测、全文检索端点、发债事件命中率等 Actions 首次运行 |
 | ETF.com | `data/etf-flows.json` | 无公开 API（v1 结论） | **未验证**：脚本内 `ETF_COM_URL = None`，未配置跳过；取数方式待核查员报告，可能长期保持未配置 |
 | ETF 流量（第一阶段） | `data/etf-flows.json` + `data/etf-selfcalc-snapshots.json`（快照累积） | TickerInside `series.json`（7 只：SOXX/SPY/XLP/XLV/XLE/XLU/XLK，null 行保留“未测得”，滚动 60 日）+ 发行商文件自算（流量 = NAV × 份额变化；BlackRock v1 CSV：TLT/SOXX，SSGA 美国版基金页：GLD/SPY/XLP/XLV/XLE/XLU/XLK；拆股按干净倍数折算，大额申赎照常算；首日流量 null）+ Farside IBIT；VOO/QQQ/SMH 本阶段记 seed；滞后 >3 个交易日自动切自算备用 | 解析与合并逻辑已离线测（mock）；**未验证**：Actions 出口对 BlackRock/SSGA/TickerInside 的实际通断、SSGA 精确 NAV 形态、flow_pct_of_assets 量级（首跑锚点核对）等首次运行；本机沙箱实测 TickerInside 与 BlackRock 通、SSGA 全 403（见 `tests/TESTS.md` §6），不代表 Actions 出口结论 |
+| ETFIQ（广度补充） | `data/etfiq.json` | 免费 JSON，无 key，署名使用：`flows/daily/latest.json`（逐只当日流量）+ `flows/aggregates.json`（1D/1W/1M 汇总与覆盖率）；流量算法与自算同款（份额变化 × NAV），只作广度补充与交叉验证，不作全市场总数 | 解析逻辑已离线测（mock，7 项）；本机实跑已通（asOf 2026-12-02：1D 净 -89.4 亿美元、覆盖 30.7%，1W 净 +13.3 亿美元、覆盖 57.6%；IVV -77.93 亿美元与自算 -77.83 亿一致）；**注意**：日度表不含 VOO/SPY，1,235 只无 category（byCategory 的 Unknown 不作分类展示）；Actions 首跑仍待验证 |
 | 价格（Yahoo） | —（不在此取） | 已在 Space 服务端自动跑 | 不在 Actions 里重复取价格 |
 
 “已离线测”= `tests/test_fetch.py` 22 项全过（见 `tests/TESTS.md`）；
