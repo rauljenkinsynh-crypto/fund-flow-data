@@ -60,33 +60,33 @@
     "source": "selfcalc-vaneck"
   },
   "QQQ": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "shares": 702050000.0,
-    "nav": 666.26,
+    "nav": 672.16,
     "source": "selfcalc-sina"
   },
   "VOO": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "shares": 1569365211.0,
-    "nav": 679.17,
+    "nav": 679.48,
     "source": "selfcalc-sina"
   },
   "SOXX_xcheck": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "shares": 255700000.0,
-    "nav": 141.16,
+    "nav": 147.3,
     "source": "xcheck-sina"
   },
   "TLT_xcheck": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "shares": 603600000.0,
-    "nav": 79.8,
+    "nav": 79.87,
     "source": "xcheck-sina"
   },
   "IBIT_xcheck": {
-    "date": "2026-12-02",
-    "shares": 1314840000.0,
-    "nav": 33.72,
+    "date": "2026-12-03",
+    "shares": 1292680000.0,
+    "nav": 29.67,
     "source": "xcheck-sina"
   },
   "XLB": {

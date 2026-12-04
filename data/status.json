@@ -1,29 +1,29 @@
 {
-  "fetched_at": "2026-12-03T17:15:45Z",
+  "fetched_at": "2026-12-04T02:49:05Z",
   "sources": {
     "ici": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:04Z",
-      "last_ok": "2026-12-03T17:15:09Z"
+      "fetched_at": "2026-12-04T02:48:32Z",
+      "last_ok": "2026-12-04T02:48:37Z"
     },
     "farside-btc": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:09Z",
-      "last_ok": "2026-12-03T17:15:11Z"
+      "fetched_at": "2026-12-04T02:48:37Z",
+      "last_ok": "2026-12-04T02:48:37Z"
     },
     "farside-eth": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:11Z",
-      "last_ok": "2026-12-03T17:15:12Z"
+      "fetched_at": "2026-12-04T02:48:37Z",
+      "last_ok": "2026-12-04T02:48:38Z"
     },
     "sosovalue-btc": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:12Z",
-      "last_ok": "2026-12-03T17:15:13Z",
+      "fetched_at": "2026-12-04T02:48:38Z",
+      "last_ok": "2026-12-04T02:48:39Z",
       "route": {
         "host": "openapi.sosovalue.com",
         "version": "v1",
@@ -34,8 +34,8 @@
     "sosovalue-eth": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:13Z",
-      "last_ok": "2026-12-03T17:15:13Z",
+      "fetched_at": "2026-12-04T02:48:39Z",
+      "last_ok": "2026-12-04T02:48:39Z",
       "route": {
         "host": "openapi.sosovalue.com",
         "version": "v1",
@@ -46,32 +46,39 @@
     "fred-dgs10": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:13Z",
-      "last_ok": "2026-12-03T17:15:14Z"
+      "fetched_at": "2026-12-04T02:48:39Z",
+      "last_ok": "2026-12-04T02:48:39Z"
     },
     "fred-credit": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:14Z",
-      "last_ok": "2026-12-03T17:15:17Z"
+      "fetched_at": "2026-12-04T02:48:39Z",
+      "last_ok": "2026-12-04T02:48:42Z"
     },
     "ai-chain": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:17Z",
-      "last_ok": "2026-12-03T17:15:23Z"
+      "fetched_at": "2026-12-04T02:48:42Z",
+      "last_ok": "2026-12-04T02:48:46Z"
     },
     "etf-flows": {
       "status": "ok",
       "error": null,
-      "fetched_at": "2026-12-03T17:15:23Z",
-      "last_ok": "2026-12-03T17:15:45Z"
+      "fetched_at": "2026-12-04T02:48:46Z",
+      "last_ok": "2026-12-04T02:49:04Z"
+    },
+    "etfiq": {
+      "status": "ok",
+      "error": null,
+      "fetched_at": "2026-12-04T02:49:04Z",
+      "last_ok": "2026-12-04T02:49:05Z"
     }
   },
   "notes": [
     "status ok/failed/blocked 按源分别记录；failed/blocked 时保留上一次的好文件并标 stale。",
     "blocked 含两种：未配置（跳过不计退出码）与 HTTP 403 反爬拦截（计入失败）。etf-flows 已接入（TickerInside + 发行商文件自算 + Farside IBIT）；ETF.com 本身仍未配置（无公开 API），不作为取数源。",
     "SoSoValue 各 symbol 的 route 字段记录本次实际走通的主机 + 版本（v1 优先、v2 备选）。",
+    "ETFIQ 免费使用须署名（ETFIQ etfiq.com）；其日度总数只覆盖有日度份额数的基金（1 日约 31% 资产），VOO/SPY 不在日度表里，不得当作全市场总数，只作广度补充与交叉验证。",
     "Actions 出口能否绕过反爬墙未验证，首次实测结果以本文件为准。"
   ]
 }

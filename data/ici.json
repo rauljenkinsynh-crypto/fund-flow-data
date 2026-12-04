@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T17:15:09Z",
+  "fetched_at": "2026-12-04T02:48:37Z",
   "source_url": "https://www.ici.org/topics/weekly-estimated-flow-reports",
   "rows": [
     {
@@ -153,20 +153,6 @@
       }
     },
     {
-      "date": "2026-11-11",
-      "report": "mmf",
-      "total": 7980.02,
-      "unit": "USD billions",
-      "categories": {
-        "Government": 6589.63,
-        "Retail": 3114.88,
-        "Institutional": 4865.14,
-        "Prime": 1230.49,
-        "Tax-exempt": 159.9,
-        "Total": 7980.02
-      }
-    },
-    {
       "date": "2026-11-18",
       "report": "combined",
       "total": 48025.0,
@@ -283,17 +269,31 @@
     {
       "date": "2026-11-24",
       "report": "mmf",
-      "total": 7978.93,
+      "total": 7978.88,
       "unit": "USD billions",
       "categories": {
-        "Government": 6593.4,
-        "Retail": 3111.63,
+        "Government": 6593.34,
+        "Retail": 3111.57,
         "Institutional": 4867.31,
         "Prime": 1224.13,
         "Tax-exempt": 161.4,
-        "Total": 7978.93
+        "Total": 7978.88
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "report": "mmf",
+      "total": 8075.61,
+      "unit": "USD billions",
+      "categories": {
+        "Government": 6686.45,
+        "Retail": 3114.98,
+        "Institutional": 4960.64,
+        "Prime": 1227.75,
+        "Tax-exempt": 161.41,
+        "Total": 8075.61
       },
-      "change_vs_prior_week": 2.49
+      "change_vs_prior_week": 96.74
     }
   ],
   "source_urls": {
