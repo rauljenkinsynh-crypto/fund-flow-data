@@ -12,9 +12,9 @@
     "source": "selfcalc-blackrock"
   },
   "GLD": {
-    "date": "2026-12-03",
-    "shares": 362300000.00454885,
-    "nav": 344.92242297,
+    "date": "2026-12-04",
+    "shares": 362899999.9989364,
+    "nav": 341.30327457,
     "source": "selfcalc-ssga"
   },
   "SPY": {
@@ -54,9 +54,9 @@
     "source": "selfcalc-ssga"
   },
   "SMH": {
-    "date": "2026-12-03",
-    "shares": 126791865.72695869,
-    "nav": 469.2096,
+    "date": "2026-12-04",
+    "shares": 126141863.47789852,
+    "nav": 440.8484,
     "source": "selfcalc-vaneck"
   },
   "QQQ": {
