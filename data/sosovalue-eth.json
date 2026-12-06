@@ -1,14 +1,7 @@
 {
-  "fetched_at": "2026-12-05T10:06:01Z",
+  "fetched_at": "2026-12-06T21:04:28Z",
   "source_url": "https://openapi.sosovalue.com/openapi/v1/etfs/summary-history?symbol=ETH&country_code=US&limit=50",
   "rows": [
-    {
-      "date": "2026-11-05",
-      "net_flow_usd": -99967666.13999926,
-      "total_value_traded_usd": 1133383411.8,
-      "total_net_assets_usd": 13039421286.653599,
-      "cum_net_inflow_usd": 12015614992.83085
-    },
     {
       "date": "2026-11-06",
       "net_flow_usd": -93188728.41500075,

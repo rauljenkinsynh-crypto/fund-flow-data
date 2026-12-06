@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T10:06:50Z",
+  "fetched_at": "2026-12-06T21:04:35Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -26,13 +26,850 @@
         "capex 未能获取（companyfacts 无最新 10-Q 的 PaymentsToAcquirePropertyPlantAndEquipment）。",
         "本季发债/偿还额未能获取（companyfacts 无对应 tag）。",
         "资产负债表项目不完整，净债务未能计算。",
-        "口径提醒：公司定义 capex 含融资租赁取得资产，大于现金购置口径；companyfacts 只取现金购置口径，双口径须人工并列。",
-        "发债事件：EDGAR 全文检索无命中或检索未验证，标为“未能获取”。"
+        "口径提醒：公司定义 capex 含融资租赁取得资产，大于现金购置口径；companyfacts 只取现金购置口径，双口径须人工并列。"
       ],
       "cik": "0001769628",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001769628.json",
-      "debt_events": [],
-      "debt_events_source": "https://efts.sec.gov/LATEST/search-index?q=%22CoreWeave+Inc%22+notes+offering&dateRange=custom&forms=8-K（检索失败：HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22CoreWeave+Inc%22+notes+offering&dateRange=custom&forms=8-K :: {\"message\": \"Internal server error\"}）"
+      "debt_events": [
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-03-12",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-19",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-17",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-09",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-22",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-12-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-28",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-07",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-28",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-18",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-11-08",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-22",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-14",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-17",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-14",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-08-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-09",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-08-12",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-08-06",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-02-26",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-11-10",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-10",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-07",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-09",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-28",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-22",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-28",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-19",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K/A",
+          "filing_date": "2025-07-07",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-10-10",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-08-07",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-12-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-17",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-09",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-31",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-05",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-12-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-22",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-21",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-07-28",
+          "company": [
+            "Galaxy Digital Inc.  (GLXY)  (CIK 0001859392)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-19",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-08",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-01-16",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-10-10",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-01-16",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-12-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-22",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-14",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-11-04",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-03",
+          "company": [
+            "Neostellar Capital Corp.  (NSLR, NSLRL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-14",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-10-24",
+          "company": [
+            "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-28",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-05-08",
+          "company": [
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-18",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-28",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-17",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-14",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-12-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-31",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-22",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-22",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-12-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-14",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-18",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-06",
+          "company": [
+            "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-21",
+          "company": [
+            "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-08-27",
+          "company": [
+            "PagerDuty, Inc.  (PD)  (CIK 0001568100)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K/A",
+          "filing_date": "2021-06-24",
+          "company": [
+            "Sysorex, Inc.  (SYSX)  (CIK 0001737372)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-03-13",
+          "company": [
+            "PagerDuty, Inc.  (PD)  (CIK 0001568100)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-18",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-08-10",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-07-27",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K/A",
+          "filing_date": "2025-07-07",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-07-07",
+          "company": [
+            "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-06",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-10-09",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-10-02",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-11-20",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-07-28",
+          "company": [
+            "Galaxy Digital Inc.  (GLXY)  (CIK 0001859392)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2021-04-14",
+          "company": [
+            "Sysorex, Inc.  (SYSX)  (CIK 0001737372)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-16",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-06",
+          "company": [
+            "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)"
+          ],
+          "accession": null,
+          "title": null
+        }
+      ],
+      "debt_events_source": "https://efts.sec.gov/LATEST/search-index?q=%22CoreWeave+Inc%22+notes+offering&dateRange=custom&forms=8-K"
     },
     {
       "ticker": "ORCL",
@@ -2853,13 +3690,432 @@
         "OCF 未能获取（companyfacts 无最新 10-Q 的 NetCashProvidedByOperatingActivities）。",
         "capex 未能获取（companyfacts 无最新 10-Q 的 PaymentsToAcquirePropertyPlantAndEquipment）。",
         "本季发债/偿还额未能获取（companyfacts 无对应 tag）。",
-        "资产负债表项目不完整，净债务未能计算。",
-        "发债事件：EDGAR 全文检索无命中或检索未验证，标为“未能获取”。"
+        "资产负债表项目不完整，净债务未能计算。"
       ],
       "cik": "0001326801",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-      "debt_events": [],
-      "debt_events_source": "https://efts.sec.gov/LATEST/search-index?q=%22Meta+Platforms%2C+Inc.%22+notes+offering&dateRange=custom&forms=8-K（检索失败：HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22Meta+Platforms%2C+Inc.%22+notes+offering&dateRange=custom&forms=8-K :: {\"message\": \"Internal server error\"}）"
+      "debt_events": [
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-05",
+          "company": [
+            "Meta Platforms, Inc.  (META, METAM)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2023-05-03",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-11-03",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-08-09",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-04",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-12",
+          "company": [
+            "Meta Platforms, Inc.  (META, METAM)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-08-09",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-08-04",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-08-09",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-11-03",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-04",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-05",
+          "company": [
+            "Meta Platforms, Inc.  (META, METAM)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2023-05-03",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-08-09",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-08-09",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-12",
+          "company": [
+            "Meta Platforms, Inc.  (META, METAM)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2023-04-03",
+          "company": [
+            "NETWORK-1 TECHNOLOGIES, INC.  (NTIP)  (CIK 0001065078)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-10-29",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-03-10",
+          "company": [
+            "Virtuix Holdings Inc.  (VTIX)  (CIK 0001606242)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-10-29",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-08-09",
+          "company": [
+            "Meta Platforms, Inc.  (META)  (CIK 0001326801)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-02-03",
+          "company": [
+            "Uniti Group Inc.  (UNIT)  (CIK 0002020795)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-07-17",
+          "company": [
+            "Uniti Group Inc.  (UNIT)  (CIK 0002020795)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-04",
+          "company": [
+            "VORNADO REALTY TRUST  (VNO, VNORP, VNO-PL, VNO-PM, VNO-PN, VNO-PO)  (CIK 0000899689)",
+            "VORNADO REALTY LP  (CIK 0001040765)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-08-03",
+          "company": [
+            "VORNADO REALTY TRUST  (VNO, VNORP, VNO-PL, VNO-PM, VNO-PN, VNO-PO)  (CIK 0000899689)",
+            "VORNADO REALTY LP  (CIK 0001040765)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-02-15",
+          "company": [
+            "VORNADO REALTY TRUST  (VNO, VNORP, VNO-PL, VNO-PM, VNO-PN, VNO-PO)  (CIK 0000899689)",
+            "VORNADO REALTY LP  (CIK 0001040765)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-02",
+          "company": [
+            "VORNADO REALTY TRUST  (VNO, VNORP, VNO-PL, VNO-PM, VNO-PN, VNO-PO)  (CIK 0000899689)",
+            "VORNADO REALTY LP  (CIK 0001040765)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-02-09",
+          "company": [
+            "VORNADO REALTY TRUST  (VNO, VNORP, VNO-PL, VNO-PM, VNO-PN, VNO-PO)  (CIK 0000899689)",
+            "VORNADO REALTY LP  (CIK 0001040765)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2023-05-23",
+          "company": [
+            "Shutterstock, Inc.  (SSTK)  (CIK 0001549346)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-10-23",
+          "company": [
+            "DIGITAL REALTY TRUST, INC.  (DLR, DLR-PJ, DLR-PK, DLR-PL)  (CIK 0001297996)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2024-07-25",
+          "company": [
+            "DIGITAL REALTY TRUST, INC.  (DLR, DLR-PJ, DLR-PK, DLR-PL)  (CIK 0001297996)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-02-05",
+          "company": [
+            "DIGITAL REALTY TRUST, INC.  (DLR, DLR-PJ, DLR-PK, DLR-PL)  (CIK 0001297996)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2023-02-16",
+          "company": [
+            "DIGITAL REALTY TRUST, INC.  (DLR, DLR-PJ, DLR-PK, DLR-PL)  (CIK 0001297996)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-09-25",
+          "company": [
+            "CLEANSPARK, INC.  (CLSK, CLSKW)  (CIK 0000827876)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2023-11-29",
+          "company": [
+            "ALEXANDRIA REAL ESTATE EQUITIES, INC.  (ARE)  (CIK 0001035443)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-03-10",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-16",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-11-20",
+          "company": [
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-06",
+          "company": [
+            "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-07-28",
+          "company": [
+            "Galaxy Digital Inc.  (GLXY)  (CIK 0001859392)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-05-01",
+          "company": [
+            "Hut 8 Corp.  (HUT)  (CIK 0001964789)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-10",
+          "company": [
+            "Hut 8 Corp.  (HUT)  (CIK 0001964789)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-01-10",
+          "company": [
+            "AXT INC  (AXTI)  (CIK 0001051627)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-07-06",
+          "company": [
+            "AXT INC  (AXTI)  (CIK 0001051627)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-08-02",
+          "company": [
+            "AXT INC  (AXTI)  (CIK 0001051627)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-03-10",
+          "company": [
+            "ENBRIDGE INC  (ENB, EBBGF, EBBNF, EBGEF, EBRGF, EBRZF, ENBFF, ENBGF, ENBHF, ENBMF, ENBNF, ENBOF, ENBRF, ENBSF)  (CIK 0000895728)"
+          ],
+          "accession": null,
+          "title": null
+        }
+      ],
+      "debt_events_source": "https://efts.sec.gov/LATEST/search-index?q=%22Meta+Platforms%2C+Inc.%22+notes+offering&dateRange=custom&forms=8-K"
     },
     {
       "ticker": "AMZN",
@@ -2954,7 +4210,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2022-12-01",
+          "filing_date": "2026-09-14",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -2963,7 +4219,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-09-14",
+          "filing_date": "2022-12-01",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -2991,6 +4247,15 @@
         {
           "form": "8-K",
           "filing_date": "2026-03-13",
+          "company": [
+            "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-12-04",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3116,7 +4381,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2012-11-29",
+          "filing_date": "2026-12-04",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3134,7 +4399,25 @@
         },
         {
           "form": "8-K",
+          "filing_date": "2012-11-29",
+          "company": [
+            "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
           "filing_date": "2017-12-20",
+          "company": [
+            "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-12-04",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3161,7 +4444,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2017-08-22",
+          "filing_date": "2007-10-23",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3170,7 +4453,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2007-10-23",
+          "filing_date": "2017-08-22",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3287,7 +4570,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2022-12-01",
+          "filing_date": "2021-05-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3296,7 +4579,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-12",
+          "filing_date": "2022-12-01",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3530,7 +4813,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2006-07-25",
+          "filing_date": "2026-03-16",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3539,7 +4822,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-03-16",
+          "filing_date": "2006-07-25",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -3758,33 +5041,6 @@
           "filing_date": "2009-01-29",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2019-11-25",
-          "company": [
-            "MONMOUTH REAL ESTATE INVESTMENT CORP  (CIK 0000067625)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2020-08-04",
-          "company": [
-            "MONMOUTH REAL ESTATE INVESTMENT CORP  (CIK 0000067625)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2023-08-15",
-          "company": [
-            "Air Transport Services Group, Inc.  (ATSG)  (CIK 0000894081)"
           ],
           "accession": null,
           "title": null
