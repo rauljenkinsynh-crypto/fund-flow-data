@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:04:28Z",
+  "fetched_at": "2026-12-08T12:45:41Z",
   "source_url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
   "rows": [
     {
@@ -9263,6 +9263,28 @@
         "ETHE": 0.0,
         "ETH": 0.0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "total": -33.6,
+      "funds": {
+        "ETHA": 27.7,
+        "ETHB": -30.8,
+        "FETH": -11.2,
+        "ETHW": 1.0,
+        "TETH": -3.6,
+        "ETHV": 0.0,
+        "QETH": 0.0,
+        "EZET": 0.0,
+        "MSSE": -7.4,
+        "ETHE": 19.9,
+        "ETH": -29.2
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "total": 0.0,
+      "funds": {}
     }
   ],
   "symbol": "ETH",
