@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T12:45:39Z",
+  "fetched_at": "2026-12-09T14:10:08Z",
   "source_url": "https://www.ici.org/topics/weekly-estimated-flow-reports",
   "rows": [
     {
@@ -17,23 +17,6 @@
         "Municipal": 1719.0,
         "Commodity": -1889.0,
         "Total": 9363.0
-      }
-    },
-    {
-      "date": "2026-10-28",
-      "report": "etf",
-      "total": 46511.0,
-      "unit": "USD millions",
-      "categories": {
-        "Equity": 34221.0,
-        "Domestic": 26586.0,
-        "World": 7635.0,
-        "Hybrid": -57.0,
-        "Bond": 14236.0,
-        "Taxable": 9375.0,
-        "Municipal": 4862.0,
-        "Commodity": -1889.0,
-        "Total": 46511.0
       }
     },
     {
@@ -172,18 +155,18 @@
     {
       "date": "2026-11-18",
       "report": "etf",
-      "total": 77034.0,
+      "total": 77140.0,
       "unit": "USD millions",
       "categories": {
         "Equity": 75061.0,
         "Domestic": 53334.0,
         "World": 21728.0,
         "Hybrid": -58.0,
-        "Bond": 1741.0,
-        "Taxable": 2223.0,
+        "Bond": 1848.0,
+        "Taxable": 2330.0,
         "Municipal": -482.0,
         "Commodity": 289.0,
-        "Total": 77034.0
+        "Total": 77140.0
       }
     },
     {
@@ -236,18 +219,18 @@
     {
       "date": "2026-11-24",
       "report": "etf",
-      "total": 18186.0,
+      "total": 19556.0,
       "unit": "USD millions",
       "categories": {
-        "Equity": 9959.0,
-        "Domestic": 14010.0,
-        "World": -4050.0,
+        "Equity": 11329.0,
+        "Domestic": 15379.0,
+        "World": -4049.0,
         "Hybrid": -127.0,
         "Bond": 11434.0,
         "Taxable": 9199.0,
         "Municipal": 2235.0,
         "Commodity": -3080.0,
-        "Total": 18186.0
+        "Total": 19556.0
       }
     },
     {
@@ -278,6 +261,23 @@
         "Prime": 1224.13,
         "Tax-exempt": 161.4,
         "Total": 7978.88
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "report": "etf",
+      "total": 37418.0,
+      "unit": "USD millions",
+      "categories": {
+        "Equity": 29137.0,
+        "Domestic": 19416.0,
+        "World": 9721.0,
+        "Hybrid": 53.0,
+        "Bond": 8152.0,
+        "Taxable": 9094.0,
+        "Municipal": -942.0,
+        "Commodity": 75.0,
+        "Total": 37418.0
       }
     },
     {
