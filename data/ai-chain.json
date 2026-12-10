@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T05:32:08Z",
+  "fetched_at": "2026-12-10T16:18:54Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -2067,18 +2067,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2015-02-12",
+          "filing_date": "2003-12-18",
           "company": [
-            "MICROSOFT CORP  (MSFT)  (CIK 0000789019)"
+            "ACCLAIM ENTERTAINMENT INC  (CIK 0000804888)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2003-12-18",
+          "filing_date": "2015-02-12",
           "company": [
-            "ACCLAIM ENTERTAINMENT INC  (CIK 0000804888)"
+            "MICROSOFT CORP  (MSFT)  (CIK 0000789019)"
           ],
           "accession": null,
           "title": null
@@ -2707,18 +2707,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2009-11-04",
+          "filing_date": "2011-02-09",
           "company": [
-            "THQ INC  (CIK 0000865570)"
+            "MAD CATZ INTERACTIVE INC  (CIK 0001088162)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2011-02-09",
+          "filing_date": "2009-11-04",
           "company": [
-            "MAD CATZ INTERACTIVE INC  (CIK 0001088162)"
+            "THQ INC  (CIK 0000865570)"
           ],
           "accession": null,
           "title": null
@@ -3378,27 +3378,27 @@
         },
         {
           "form": "8-K",
+          "filing_date": "2026-11-24",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-24",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
           "filing_date": "2026-05-11",
           "company": [
             "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2026-11-24",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2026-11-24",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
           ],
           "accession": null,
           "title": null
