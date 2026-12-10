@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T14:10:23Z",
+  "fetched_at": "2026-12-10T05:32:08Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -87,7 +87,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-09-17",
+          "filing_date": "2026-04-09",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -96,7 +96,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-04-09",
+          "filing_date": "2026-09-17",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -627,7 +627,25 @@
         },
         {
           "form": "8-K",
+          "filing_date": "2026-12-09",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
           "filing_date": "2026-09-17",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-12-09",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -711,6 +729,15 @@
           "filing_date": "2026-05-06",
           "company": [
             "Core Scientific, Inc./tx  (CORZ, CORZR, CORZW, CORZZ)  (CIK 0001839341)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-12-09",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
           "accession": null,
           "title": null
@@ -2040,18 +2067,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2003-12-18",
+          "filing_date": "2015-02-12",
           "company": [
-            "ACCLAIM ENTERTAINMENT INC  (CIK 0000804888)"
+            "MICROSOFT CORP  (MSFT)  (CIK 0000789019)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2015-02-12",
+          "filing_date": "2003-12-18",
           "company": [
-            "MICROSOFT CORP  (MSFT)  (CIK 0000789019)"
+            "ACCLAIM ENTERTAINMENT INC  (CIK 0000804888)"
           ],
           "accession": null,
           "title": null
@@ -3351,27 +3378,27 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-11-24",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2026-11-24",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
           "filing_date": "2026-05-11",
           "company": [
             "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-24",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-11-24",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
           ],
           "accession": null,
           "title": null
@@ -4849,7 +4876,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-06-12",
+          "filing_date": "2010-07-22",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4858,7 +4885,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2010-07-22",
+          "filing_date": "2026-06-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],

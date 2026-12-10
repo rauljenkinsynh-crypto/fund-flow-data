@@ -1,55 +1,22 @@
 {
-  "fetched_at": "2026-12-09T14:10:08Z",
+  "fetched_at": "2026-12-10T05:31:56Z",
   "source_url": "https://www.ici.org/topics/weekly-estimated-flow-reports",
   "rows": [
     {
-      "date": "2026-10-28",
-      "report": "combined",
-      "total": 9363.0,
-      "unit": "USD millions",
-      "categories": {
-        "Equity": 11081.0,
-        "Domestic": 7097.0,
-        "World": 3985.0,
-        "Hybrid": -2993.0,
-        "Bond": 3164.0,
-        "Taxable": 1445.0,
-        "Municipal": 1719.0,
-        "Commodity": -1889.0,
-        "Total": 9363.0
-      }
-    },
-    {
-      "date": "2026-10-28",
-      "report": "flows",
-      "total": -37148.0,
-      "unit": "USD millions",
-      "categories": {
-        "Total equity": -23140.0,
-        "Domestic": -19489.0,
-        "World": -3651.0,
-        "Hybrid": -2936.0,
-        "Total bond": -11072.0,
-        "Taxable": -7930.0,
-        "Municipal": -3142.0,
-        "Total": -37148.0
-      }
-    },
-    {
       "date": "2026-11-04",
       "report": "combined",
-      "total": 17153.0,
+      "total": 17060.0,
       "unit": "USD millions",
       "categories": {
-        "Equity": 17432.0,
+        "Equity": 17430.0,
         "Domestic": 11914.0,
-        "World": 5518.0,
-        "Hybrid": -2762.0,
-        "Bond": 2353.0,
-        "Taxable": 2456.0,
-        "Municipal": -104.0,
+        "World": 5517.0,
+        "Hybrid": -2763.0,
+        "Bond": 2262.0,
+        "Taxable": 2367.0,
+        "Municipal": -105.0,
         "Commodity": 130.0,
-        "Total": 17153.0
+        "Total": 17060.0
       }
     },
     {
@@ -72,17 +39,17 @@
     {
       "date": "2026-11-04",
       "report": "flows",
-      "total": -32676.0,
+      "total": -32769.0,
       "unit": "USD millions",
       "categories": {
-        "Total equity": -18107.0,
+        "Total equity": -18108.0,
         "Domestic": -18954.0,
-        "World": 848.0,
+        "World": 846.0,
         "Hybrid": -3034.0,
-        "Total bond": -11536.0,
-        "Taxable": -9772.0,
-        "Municipal": -1764.0,
-        "Total": -32676.0
+        "Total bond": -11627.0,
+        "Taxable": -9862.0,
+        "Municipal": -1765.0,
+        "Total": -32769.0
       }
     },
     {
@@ -138,18 +105,18 @@
     {
       "date": "2026-11-18",
       "report": "combined",
-      "total": 48025.0,
+      "total": 47749.0,
       "unit": "USD millions",
       "categories": {
-        "Equity": 56105.0,
-        "Domestic": 38241.0,
+        "Equity": 55869.0,
+        "Domestic": 38005.0,
         "World": 17864.0,
-        "Hybrid": -3254.0,
-        "Bond": -5115.0,
-        "Taxable": -4676.0,
+        "Hybrid": -3290.0,
+        "Bond": -5118.0,
+        "Taxable": -4679.0,
         "Municipal": -439.0,
         "Commodity": 289.0,
-        "Total": 48025.0
+        "Total": 47749.0
       }
     },
     {
@@ -172,17 +139,17 @@
     {
       "date": "2026-11-18",
       "report": "flows",
-      "total": -29009.0,
+      "total": -29391.0,
       "unit": "USD millions",
       "categories": {
-        "Total equity": -18957.0,
-        "Domestic": -15093.0,
+        "Total equity": -19193.0,
+        "Domestic": -15329.0,
         "World": -3864.0,
-        "Hybrid": -3197.0,
-        "Total bond": -6856.0,
-        "Taxable": -6899.0,
+        "Hybrid": -3233.0,
+        "Total bond": -6966.0,
+        "Taxable": -7009.0,
         "Municipal": 43.0,
-        "Total": -29009.0
+        "Total": -29391.0
       }
     },
     {
@@ -202,18 +169,18 @@
     {
       "date": "2026-11-24",
       "report": "combined",
-      "total": -20647.0,
+      "total": -20515.0,
       "unit": "USD millions",
       "categories": {
-        "Equity": -8633.0,
-        "Domestic": -775.0,
-        "World": -7858.0,
+        "Equity": -8498.0,
+        "Domestic": -639.0,
+        "World": -7859.0,
         "Hybrid": -4714.0,
-        "Bond": -4219.0,
-        "Taxable": -5245.0,
-        "Municipal": 1026.0,
+        "Bond": -4223.0,
+        "Taxable": -5247.0,
+        "Municipal": 1024.0,
         "Commodity": -3080.0,
-        "Total": -20647.0
+        "Total": -20515.0
       }
     },
     {
@@ -236,17 +203,17 @@
     {
       "date": "2026-11-24",
       "report": "flows",
-      "total": -38833.0,
+      "total": -40071.0,
       "unit": "USD millions",
       "categories": {
-        "Total equity": -18593.0,
-        "Domestic": -14785.0,
-        "World": -3808.0,
+        "Total equity": -19828.0,
+        "Domestic": -16018.0,
+        "World": -3810.0,
         "Hybrid": -4587.0,
-        "Total bond": -15653.0,
-        "Taxable": -14444.0,
-        "Municipal": -1209.0,
-        "Total": -38833.0
+        "Total bond": -15656.0,
+        "Taxable": -14446.0,
+        "Municipal": -1211.0,
+        "Total": -40071.0
       }
     },
     {
@@ -265,6 +232,23 @@
     },
     {
       "date": "2026-12-02",
+      "report": "combined",
+      "total": -4015.0,
+      "unit": "USD millions",
+      "categories": {
+        "Equity": 9604.0,
+        "Domestic": 7001.0,
+        "World": 2604.0,
+        "Hybrid": -3465.0,
+        "Bond": -10230.0,
+        "Taxable": -7233.0,
+        "Municipal": -2996.0,
+        "Commodity": 75.0,
+        "Total": -4015.0
+      }
+    },
+    {
+      "date": "2026-12-02",
       "report": "etf",
       "total": 37418.0,
       "unit": "USD millions",
@@ -278,6 +262,22 @@
         "Municipal": -942.0,
         "Commodity": 75.0,
         "Total": 37418.0
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "report": "flows",
+      "total": -41433.0,
+      "unit": "USD millions",
+      "categories": {
+        "Total equity": -19533.0,
+        "Domestic": -12415.0,
+        "World": -7118.0,
+        "Hybrid": -3518.0,
+        "Total bond": -18382.0,
+        "Taxable": -16327.0,
+        "Municipal": -2054.0,
+        "Total": -41433.0
       }
     },
     {
