@@ -1,17 +1,7 @@
 {
-  "fetched_at": "2026-12-10T16:18:49Z",
+  "fetched_at": "2026-12-11T17:33:27Z",
   "source_url": "https://api.stlouisfed.org/fred/series/observations?file_type=json（6 档 ICE BofA OAS，api_key 已脱敏）",
   "rows": [
-    {
-      "date": "2023-12-11",
-      "hy": 3.79,
-      "ig": 1.1,
-      "bbb": 1.38,
-      "bb": 2.34,
-      "b": 3.9,
-      "ccc": 9.62,
-      "ccc_minus_b": 5.719999999999999
-    },
     {
       "date": "2023-12-12",
       "hy": 3.76,
@@ -7931,44 +7921,64 @@
       "b": 3.97,
       "ccc": 13.59,
       "ccc_minus_b": 9.62
+    },
+    {
+      "date": "2026-12-09",
+      "hy": 3.65,
+      "ig": 0.95,
+      "bbb": 1.2,
+      "bb": 2.17,
+      "b": 4.04,
+      "ccc": 13.69,
+      "ccc_minus_b": 9.649999999999999
+    },
+    {
+      "date": "2026-12-10",
+      "hy": 3.76,
+      "ig": 0.97,
+      "bbb": 1.21,
+      "bb": 2.27,
+      "b": 4.17,
+      "ccc": 13.81,
+      "ccc_minus_b": 9.64
     }
   ],
   "series": {
     "BAMLH0A0HYM2": {
       "label": "高收益债 OAS",
       "unit": "percent",
-      "latest_value": 3.6,
-      "latest_date": "2026-12-08"
+      "latest_value": 3.76,
+      "latest_date": "2026-12-10"
     },
     "BAMLC0A0CM": {
       "label": "投资级 OAS",
       "unit": "percent",
-      "latest_value": 0.95,
-      "latest_date": "2026-12-08"
+      "latest_value": 0.97,
+      "latest_date": "2026-12-10"
     },
     "BAMLC0A4CBBB": {
       "label": "BBB 级 OAS",
       "unit": "percent",
-      "latest_value": 1.2,
-      "latest_date": "2026-12-08"
+      "latest_value": 1.21,
+      "latest_date": "2026-12-10"
     },
     "BAMLH0A1HYBB": {
       "label": "BB 级 OAS",
       "unit": "percent",
-      "latest_value": 2.14,
-      "latest_date": "2026-12-08"
+      "latest_value": 2.27,
+      "latest_date": "2026-12-10"
     },
     "BAMLH0A2HYB": {
       "label": "单 B 级 OAS",
       "unit": "percent",
-      "latest_value": 3.97,
-      "latest_date": "2026-12-08"
+      "latest_value": 4.17,
+      "latest_date": "2026-12-10"
     },
     "BAMLH0A3HYC": {
       "label": "CCC 及以下 OAS",
       "unit": "percent",
-      "latest_value": 13.59,
-      "latest_date": "2026-12-08"
+      "latest_value": 13.81,
+      "latest_date": "2026-12-10"
     }
   },
   "derived": {
@@ -7976,11 +7986,11 @@
       "label": "CCC−B 缺口",
       "formula": "BAMLH0A3HYC − BAMLH0A2HYB",
       "unit": "percent",
-      "latest_value": 9.62,
-      "latest_date": "2026-12-08"
+      "latest_value": 9.64,
+      "latest_date": "2026-12-10"
     }
   },
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "unit": "percent",
   "notes": [
     "FRED 数据 T+1：当日值次日早上才出；最新值截至日为 FRED 返回的日期，不是今天。",

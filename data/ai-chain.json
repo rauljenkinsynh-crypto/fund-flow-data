@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T16:18:54Z",
+  "fetched_at": "2026-12-11T17:33:34Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -2707,18 +2707,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2011-02-09",
+          "filing_date": "2009-11-04",
           "company": [
-            "MAD CATZ INTERACTIVE INC  (CIK 0001088162)"
+            "THQ INC  (CIK 0000865570)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2009-11-04",
+          "filing_date": "2011-02-09",
           "company": [
-            "THQ INC  (CIK 0000865570)"
+            "MAD CATZ INTERACTIVE INC  (CIK 0001088162)"
           ],
           "accession": null,
           "title": null
@@ -3189,18 +3189,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2025-05-01",
+          "filing_date": "2026-08-10",
           "company": [
-            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2026-08-10",
+          "filing_date": "2025-05-01",
           "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
+            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
           ],
           "accession": null,
           "title": null
@@ -4615,7 +4615,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-12",
+          "filing_date": "2022-12-01",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4624,7 +4624,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2022-12-01",
+          "filing_date": "2021-05-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
