@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T17:33:34Z",
+  "fetched_at": "2026-12-12T16:25:12Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -4876,7 +4876,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2010-07-22",
+          "filing_date": "2026-06-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4885,7 +4885,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-06-12",
+          "filing_date": "2010-07-22",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
