@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T16:25:08Z",
+  "fetched_at": "2026-12-14T04:07:29Z",
   "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&api_key=<redacted>&file_type=json",
   "rows": [
     {

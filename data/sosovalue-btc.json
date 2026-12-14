@@ -1,21 +1,7 @@
 {
-  "fetched_at": "2026-12-12T16:25:07Z",
+  "fetched_at": "2026-12-14T04:07:28Z",
   "source_url": "https://openapi.sosovalue.com/openapi/v1/etfs/summary-history?symbol=BTC&country_code=US&limit=50",
   "rows": [
-    {
-      "date": "2026-11-12",
-      "net_flow_usd": -283997508.0,
-      "total_value_traded_usd": 2885345830.3,
-      "total_net_assets_usd": 89556010553.95004,
-      "cum_net_inflow_usd": 54818561082.088
-    },
-    {
-      "date": "2026-11-13",
-      "net_flow_usd": -185450233.4,
-      "total_value_traded_usd": 2588280169.4,
-      "total_net_assets_usd": 86199738908.25476,
-      "cum_net_inflow_usd": 54633110848.687996
-    },
     {
       "date": "2026-11-16",
       "net_flow_usd": 7986219.699999999,
