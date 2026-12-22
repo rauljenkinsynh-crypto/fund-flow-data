@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T17:36:47Z",
+  "fetched_at": "2026-12-22T08:24:40Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -204,18 +204,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-06-09",
+          "filing_date": "2026-08-11",
           "company": [
-            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2026-08-11",
+          "filing_date": "2026-06-09",
           "company": [
-            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+            "Applied Digital Corp.  (APLD)  (CIK 0001144879)"
           ],
           "accession": null,
           "title": null
@@ -231,18 +231,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-04-21",
+          "filing_date": "2025-08-06",
           "company": [
-            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2025-08-06",
+          "filing_date": "2026-04-21",
           "company": [
-            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
           "accession": null,
           "title": null
@@ -1775,18 +1775,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2001-07-11",
+          "filing_date": "2021-05-20",
           "company": [
-            "ACCRUE SOFTWARE INC  (CIK 0001087243)"
+            "OneSpan Inc.  (OSPN)  (CIK 0001044777)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-20",
+          "filing_date": "2001-07-11",
           "company": [
-            "OneSpan Inc.  (OSPN)  (CIK 0001044777)"
+            "ACCRUE SOFTWARE INC  (CIK 0001087243)"
           ],
           "accession": null,
           "title": null
@@ -2580,18 +2580,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2013-05-30",
+          "filing_date": "2005-02-15",
           "company": [
-            "SPLUNK INC  (CIK 0001353283)"
+            "AUDIBLE INC  (CIK 0001077926)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2005-02-15",
+          "filing_date": "2013-05-30",
           "company": [
-            "AUDIBLE INC  (CIK 0001077926)"
+            "SPLUNK INC  (CIK 0001353283)"
           ],
           "accession": null,
           "title": null
@@ -3243,18 +3243,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-08-10",
+          "filing_date": "2026-02-13",
           "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
+            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2026-02-13",
+          "filing_date": "2026-08-10",
           "company": [
-            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
           ],
           "accession": null,
           "title": null
@@ -4318,7 +4318,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-12-04",
+          "filing_date": "2021-05-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4327,7 +4327,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-12",
+          "filing_date": "2026-12-04",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4633,7 +4633,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-12",
+          "filing_date": "2022-12-01",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4642,7 +4642,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2022-12-01",
+          "filing_date": "2021-05-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
