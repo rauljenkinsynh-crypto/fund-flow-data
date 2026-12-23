@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T08:15:09Z",
+  "fetched_at": "2026-12-23T20:28:45Z",
   "source_url": "https://openapi.sosovalue.com/openapi/v1/etfs/summary-history?symbol=BTC&country_code=US&limit=50",
   "rows": [
     {
