@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T08:24:40Z",
+  "fetched_at": "2026-12-23T08:15:17Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -231,18 +231,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2025-08-06",
+          "filing_date": "2026-04-21",
           "company": [
-            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2026-04-21",
+          "filing_date": "2025-08-06",
           "company": [
-            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+            "SURO CAPITAL CORP.  (SSSS, SSSSL)  (CIK 0001509470)"
           ],
           "accession": null,
           "title": null
@@ -294,7 +294,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2025-05-28",
+          "filing_date": "2025-07-22",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -303,7 +303,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2025-07-22",
+          "filing_date": "2025-05-28",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -708,7 +708,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-04-14",
+          "filing_date": "2026-06-18",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -717,7 +717,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-06-18",
+          "filing_date": "2026-04-14",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -2580,18 +2580,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2005-02-15",
+          "filing_date": "2013-05-30",
           "company": [
-            "AUDIBLE INC  (CIK 0001077926)"
+            "SPLUNK INC  (CIK 0001353283)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2013-05-30",
+          "filing_date": "2005-02-15",
           "company": [
-            "SPLUNK INC  (CIK 0001353283)"
+            "AUDIBLE INC  (CIK 0001077926)"
           ],
           "accession": null,
           "title": null
@@ -4633,7 +4633,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2022-12-01",
+          "filing_date": "2021-05-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4642,7 +4642,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-12",
+          "filing_date": "2022-12-01",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4768,7 +4768,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2017-08-16",
+          "filing_date": "2005-04-26",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4777,7 +4777,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2005-04-26",
+          "filing_date": "2017-08-16",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],

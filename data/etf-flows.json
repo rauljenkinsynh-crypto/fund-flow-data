@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "TickerInside / 自算（BlackRock、SSGA、VanEck 发行商文件；新浪 QQQ/VOO 份额、SOXX/TLT/IBIT 交叉核对） / Farside（BTC/ETH ETF）",
   "source_url": "https://tickerinside.com/api/v1/etf-flows/series.json",
-  "fetched_at_utc": "2026-12-22T09:44:31Z",
+  "fetched_at_utc": "2026-12-23T08:15:33Z",
   "status": "live",
   "attribution": {
     "credit": "TickerInside",
@@ -10,8 +10,8 @@
     "note": "须署名 TickerInside + 链接；每次只取最新文件，不攒整档历史。"
   },
   "weekly": {
-    "coverage_week_end_et": "2026-12-09",
-    "equity_etf_usd_100m": 5762.4,
+    "coverage_week_end_et": "2026-12-16",
+    "equity_etf_usd_100m": 5916.1,
     "source": "ici",
     "note": "ICI etf 报告最新周 Total（百万美元→亿美元）。"
   },
@@ -20,14 +20,14 @@
   "tracked": [
     {
       "ticker": "SOXX",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": null,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": -18.8083,
+      "aum_usd_100m": 423.2498,
+      "pct_of_aum": -4.4438,
       "flag_over_5pct": false,
       "source": "tickerinside",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-10-14",
@@ -253,20 +253,26 @@
           "date": "2026-12-18",
           "flow_usd_100m": null,
           "source": "tickerinside"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": -18.8083,
+          "source": "tickerinside"
         }
       ],
-      "note": "TickerInside 当日未测得，且自算无流量。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 04:44 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "两路不一致（同日两路流量差值 >10%），展示以主路为准。；新浪交叉核对盘中跳过快照（当前美东 03:15 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。",
+      "alternate_flow": -4.0955
     },
     {
       "ticker": "SMH",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 610.6697,
-      "pct_of_aum": null,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": 2.22,
+      "aum_usd_100m": 584.2784,
+      "pct_of_aum": 0.38,
       "flag_over_5pct": false,
       "source": "selfcalc-vaneck",
-      "as_of_date": "2026-12-21",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-22",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-25",
@@ -357,9 +363,14 @@
           "date": "2026-12-21",
           "flow_usd_100m": -3.2609,
           "source": "selfcalc-vaneck"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 2.22,
+          "source": "selfcalc-vaneck"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "VOO",
@@ -403,17 +414,17 @@
           "source": "selfcalc-sina"
         }
       ],
-      "note": "新浪盘中跳过快照（当前美东 04:44 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "新浪盘中跳过快照（当前美东 03:15 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "SPY",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": 282.2332,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": -75.292,
       "aum_usd_100m": 7894.48,
-      "pct_of_aum": 3.5751,
+      "pct_of_aum": -0.9537,
       "flag_over_5pct": false,
       "source": "tickerinside",
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-21",
       "status": "live",
       "daily": [
         {
@@ -633,11 +644,11 @@
         },
         {
           "date": "2026-12-21",
-          "flow_usd_100m": 295.5906,
-          "source": "selfcalc-ssga"
+          "flow_usd_100m": -75.292,
+          "source": "tickerinside"
         }
       ],
-      "note": "pct 按快照日总资产现算（快照截至 2026-12-21，流量日 2026-12-18）。"
+      "note": ""
     },
     {
       "ticker": "QQQ",
@@ -681,24 +692,19 @@
           "source": "selfcalc-sina"
         }
       ],
-      "note": "新浪盘中跳过快照（当前美东 04:44 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": "新浪盘中跳过快照（当前美东 03:15 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IBIT",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -1.02,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": 0.083,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.548,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.511,
@@ -993,18 +999,23 @@
           "date": "2026-12-21",
           "flow_usd_100m": -1.02,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.083,
+          "source": "farside"
         }
       ],
-      "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 04:44 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 03:15 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
     },
     {
       "ticker": "XLP",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -1.5277,
+      "daily_flow_usd_100m": 8.824,
       "aum_usd_100m": 146.8095,
-      "pct_of_aum": -1.0406,
-      "flag_over_5pct": false,
-      "source": "selfcalc-ssga",
+      "pct_of_aum": 6.0105,
+      "flag_over_5pct": true,
+      "source": "tickerinside",
       "as_of_date": "2026-12-21",
       "status": "live",
       "daily": [
@@ -1225,20 +1236,20 @@
         },
         {
           "date": "2026-12-21",
-          "flow_usd_100m": -1.5277,
-          "source": "selfcalc-ssga"
+          "flow_usd_100m": 8.824,
+          "source": "tickerinside"
         }
       ],
-      "note": "TickerInside 当日未测得，改用自算备用。"
+      "note": ""
     },
     {
       "ticker": "XLV",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -0.3562,
+      "daily_flow_usd_100m": 5.9828,
       "aum_usd_100m": 456.9028,
-      "pct_of_aum": -0.078,
+      "pct_of_aum": 1.3094,
       "flag_over_5pct": false,
-      "source": "selfcalc-ssga",
+      "source": "tickerinside",
       "as_of_date": "2026-12-21",
       "status": "live",
       "daily": [
@@ -1459,20 +1470,20 @@
         },
         {
           "date": "2026-12-21",
-          "flow_usd_100m": -0.3562,
-          "source": "selfcalc-ssga"
+          "flow_usd_100m": 5.9828,
+          "source": "tickerinside"
         }
       ],
-      "note": "TickerInside 当日未测得，改用自算备用。"
+      "note": ""
     },
     {
       "ticker": "XLE",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -1.0293,
+      "daily_flow_usd_100m": 2.0538,
       "aum_usd_100m": 374.5101,
-      "pct_of_aum": -0.2748,
+      "pct_of_aum": 0.5484,
       "flag_over_5pct": false,
-      "source": "selfcalc-ssga",
+      "source": "tickerinside",
       "as_of_date": "2026-12-21",
       "status": "live",
       "daily": [
@@ -1693,20 +1704,20 @@
         },
         {
           "date": "2026-12-21",
-          "flow_usd_100m": -1.0293,
-          "source": "selfcalc-ssga"
+          "flow_usd_100m": 2.0538,
+          "source": "tickerinside"
         }
       ],
-      "note": "TickerInside 当日未测得，改用自算备用。"
+      "note": ""
     },
     {
       "ticker": "XLU",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.1499,
+      "daily_flow_usd_100m": 0.2145,
       "aum_usd_100m": 225.4521,
-      "pct_of_aum": 0.0665,
+      "pct_of_aum": 0.0951,
       "flag_over_5pct": false,
-      "source": "selfcalc-ssga",
+      "source": "tickerinside",
       "as_of_date": "2026-12-21",
       "status": "live",
       "daily": [
@@ -1927,20 +1938,20 @@
         },
         {
           "date": "2026-12-21",
-          "flow_usd_100m": 0.1499,
-          "source": "selfcalc-ssga"
+          "flow_usd_100m": 0.2145,
+          "source": "tickerinside"
         }
       ],
-      "note": "TickerInside 当日未测得，改用自算备用。"
+      "note": ""
     },
     {
       "ticker": "XLK",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -1.6013,
+      "daily_flow_usd_100m": 1.493,
       "aum_usd_100m": 1151.5223,
-      "pct_of_aum": -0.1391,
+      "pct_of_aum": 0.1297,
       "flag_over_5pct": false,
-      "source": "selfcalc-ssga",
+      "source": "tickerinside",
       "as_of_date": "2026-12-21",
       "status": "live",
       "daily": [
@@ -2161,22 +2172,22 @@
         },
         {
           "date": "2026-12-21",
-          "flow_usd_100m": -1.6013,
-          "source": "selfcalc-ssga"
+          "flow_usd_100m": 1.493,
+          "source": "tickerinside"
         }
       ],
-      "note": "TickerInside 当日未测得，改用自算备用。"
+      "note": ""
     },
     {
       "ticker": "TLT",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 524.2891,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": 8.4456,
+      "aum_usd_100m": 520.1197,
+      "pct_of_aum": 1.6238,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-25",
@@ -2262,20 +2273,25 @@
           "date": "2026-12-18",
           "flow_usd_100m": 6.7761,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": 8.4456,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-18 ≤ 上日 2026-12-18），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 04:44 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "新浪交叉核对盘中跳过快照（当前美东 03:15 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
     },
     {
       "ticker": "GLD",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 1207.255,
-      "pct_of_aum": null,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": -0.0,
+      "aum_usd_100m": 1203.4048,
+      "pct_of_aum": -0.0,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
-      "as_of_date": "2026-12-21",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-22",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-25",
@@ -2366,20 +2382,25 @@
           "date": "2026-12-21",
           "flow_usd_100m": -1.6574,
           "source": "selfcalc-ssga"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": -0.0,
+          "source": "selfcalc-ssga"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "XLB",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.8792,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 77.3184,
-      "pct_of_aum": 1.1371,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2452,18 +2473,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLC",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -0.5763,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 234.545,
-      "pct_of_aum": -0.2457,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2536,18 +2557,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLF",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -3.5431,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 494.6606,
-      "pct_of_aum": -0.7163,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2620,18 +2641,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLI",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -1.1676,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 298.4475,
-      "pct_of_aum": -0.3912,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2704,18 +2725,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLRE",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 1.4943,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 84.9564,
-      "pct_of_aum": 1.7589,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2788,18 +2809,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLY",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 2.7622,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 226.452,
-      "pct_of_aum": 1.2198,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2872,18 +2893,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "DIA",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -0.0,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 447.5161,
-      "pct_of_aum": -0.0,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2956,18 +2977,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IWM",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 735.0708,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": -8.0799,
+      "aum_usd_100m": 742.6777,
+      "pct_of_aum": -1.0879,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-27",
@@ -3048,20 +3069,25 @@
           "date": "2026-12-18",
           "flow_usd_100m": -2.2415,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": -8.0799,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-18 ≤ 上日 2026-12-18），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "IVV",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 8664.4888,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": 112.837,
+      "aum_usd_100m": 8702.3738,
+      "pct_of_aum": 1.2966,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-27",
@@ -3142,9 +3168,14 @@
           "date": "2026-12-18",
           "flow_usd_100m": 89.8009,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": 112.837,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-18 ≤ 上日 2026-12-18），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "AGG",
@@ -3242,14 +3273,14 @@
     },
     {
       "ticker": "LQD",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 350.5077,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": 1.9321,
+      "aum_usd_100m": 346.867,
+      "pct_of_aum": 0.557,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-27",
@@ -3330,20 +3361,25 @@
           "date": "2026-12-18",
           "flow_usd_100m": 4.4433,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": 1.9321,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-18 ≤ 上日 2026-12-18），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "HYG",
       "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 5.2585,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 187.8351,
-      "pct_of_aum": 2.7995,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
       "as_of_date": "2026-12-21",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-27",
@@ -3431,18 +3467,18 @@
           "source": "selfcalc-blackrock"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-21 ≤ 上日 2026-12-21），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IEF",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 453.327,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": -0.0903,
+      "aum_usd_100m": 450.2189,
+      "pct_of_aum": -0.02,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-27",
@@ -3523,20 +3559,25 @@
           "date": "2026-12-18",
           "flow_usd_100m": -3.0894,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": -0.0903,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-18 ≤ 上日 2026-12-18），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "EFA",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 745.7692,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": 5.3117,
+      "aum_usd_100m": 753.6679,
+      "pct_of_aum": 0.7048,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-27",
@@ -3617,20 +3658,25 @@
           "date": "2026-12-18",
           "flow_usd_100m": 0.0,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": 5.3117,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-18 ≤ 上日 2026-12-18），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "EEM",
-      "date_et": "2026-12-18",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 264.7823,
-      "pct_of_aum": null,
+      "date_et": "2026-12-21",
+      "daily_flow_usd_100m": 0.0,
+      "aum_usd_100m": 269.4936,
+      "pct_of_aum": 0.0,
       "flag_over_5pct": false,
       "source": "selfcalc-blackrock",
-      "as_of_date": "2026-12-18",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-21",
+      "status": "live",
       "daily": [
         {
           "date": "2026-11-27",
@@ -3711,26 +3757,26 @@
           "date": "2026-12-18",
           "flow_usd_100m": 0.0,
           "source": "selfcalc-blackrock"
+        },
+        {
+          "date": "2026-12-21",
+          "flow_usd_100m": 0.0,
+          "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-18 ≤ 上日 2026-12-18），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "FBTC",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": -1.008,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": -0.04,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": -0.109,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -4024,6 +4070,11 @@
         {
           "date": "2026-12-21",
           "flow_usd_100m": -1.008,
+          "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": -0.04,
           "source": "farside"
         }
       ],
@@ -4345,20 +4396,15 @@
     },
     {
       "ticker": "BITB",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.01,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": -0.45,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": -0.181,
@@ -4653,26 +4699,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.01,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": -0.45,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "GBTC",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": -0.232,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -4967,26 +5013,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "HODL",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -5281,26 +5327,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "BTC",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.087,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.103,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -5595,26 +5641,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.087,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "BTCO",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -5909,26 +5955,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "BTCW",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -6223,26 +6269,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "BRRR",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -6537,26 +6583,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "EZBC",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.0,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": -0.133,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -6851,26 +6897,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": -0.133,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "MSBT",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.0,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": 0.072,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -7165,26 +7211,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.072,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "ETHA",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.146,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": -0.325,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.154,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": -0.089,
@@ -7479,26 +7525,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.146,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": -0.325,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "ETHB",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -7793,26 +7839,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "FETH",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.058,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": -0.067,
@@ -8107,26 +8153,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.058,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "ETHW",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -8421,26 +8467,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "ETHV",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -8735,26 +8781,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "QETH",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -9049,26 +9095,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "EZET",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-25",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-28",
           "flow_usd_100m": 0.0,
@@ -9363,26 +9409,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "MSSE",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -9677,26 +9723,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "ETHE",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -9991,26 +10037,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "ETH",
-      "date_et": "2026-12-21",
-      "daily_flow_usd_100m": 0.062,
+      "date_et": "2026-12-22",
+      "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.0,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.128,
@@ -10305,26 +10351,26 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.062,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "TETH",
-      "date_et": "2026-12-21",
+      "date_et": "2026-12-22",
       "daily_flow_usd_100m": 0.0,
       "aum_usd_100m": null,
       "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "farside",
-      "as_of_date": "2026-12-21",
+      "as_of_date": "2026-12-22",
       "status": "live",
       "daily": [
-        {
-          "date": "2026-09-28",
-          "flow_usd_100m": 0.017,
-          "source": "farside"
-        },
         {
           "date": "2026-09-29",
           "flow_usd_100m": 0.0,
@@ -10619,14 +10665,19 @@
           "date": "2026-12-21",
           "flow_usd_100m": 0.0,
           "source": "farside"
+        },
+        {
+          "date": "2026-12-22",
+          "flow_usd_100m": 0.0,
+          "source": "farside"
         }
       ],
       "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。"
     }
   ],
   "notes": [
-    "TickerInside：锚点 2026-11-11 已滑出 20 日窗口（窗口 2026-11-20–2026-12-18），跳过锚点核对。",
-    "TickerInside 最新收盘日 2026-12-18，滞后约 2 个交易日（截至 2026-12-22）。",
+    "TickerInside：锚点 2026-11-11 已滑出 20 日窗口（窗口 2026-11-23–2026-12-21），跳过锚点核对。",
+    "TickerInside 最新收盘日 2026-12-21，滞后约 2 个交易日（截至 2026-12-23）。",
     "monthly_bond_etf_usd_100m 7100.0 为种子值（10 月债券 ETF，暂无 live 路）。",
     "ytd_etf_net_usd_100m 17900.0 为种子值（年初至今 ETF，暂无 live 路）。"
   ]
