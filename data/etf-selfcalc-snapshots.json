@@ -1,20 +1,20 @@
 {
   "TLT": {
-    "date": "2026-12-22",
-    "shares": 650600000.0,
-    "nav": 80.59941490977559,
+    "date": "2026-12-24",
+    "shares": 656700000.0,
+    "nav": 79.66647694254607,
     "source": "selfcalc-blackrock"
   },
   "SOXX": {
-    "date": "2026-12-22",
-    "shares": 286950000.0,
-    "nav": 134.55151084655864,
+    "date": "2026-12-24",
+    "shares": 268200000.0,
+    "nav": 140.74430105723346,
     "source": "selfcalc-blackrock"
   },
   "GLD": {
-    "date": "2026-12-23",
-    "shares": 363899999.9983966,
-    "nav": 328.05234214,
+    "date": "2026-12-24",
+    "shares": 363899999.9970542,
+    "nav": 333.70582717,
     "source": "selfcalc-ssga"
   },
   "SPY": {
@@ -54,9 +54,9 @@
     "source": "selfcalc-ssga"
   },
   "SMH": {
-    "date": "2026-12-23",
-    "shares": 131541885.11386096,
-    "nav": 451.823,
+    "date": "2026-12-24",
+    "shares": 129891882.36717716,
+    "nav": 448.5317,
     "source": "selfcalc-vaneck"
   },
   "QQQ": {
@@ -132,51 +132,51 @@
     "source": "selfcalc-ssga"
   },
   "IWM": {
-    "date": "2026-12-23",
-    "shares": 278550000.0,
-    "nav": 265.08825521130757,
+    "date": "2026-12-24",
+    "shares": 276800000.0,
+    "nav": 265.9447845455569,
     "source": "selfcalc-blackrock"
   },
   "IVV": {
-    "date": "2026-12-22",
-    "shares": 1185000000.0,
-    "nav": 729.5451565747268,
+    "date": "2026-12-24",
+    "shares": 1180350000.0,
+    "nav": 742.8933792691248,
     "source": "selfcalc-blackrock"
   },
   "AGG": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "shares": 1457000000.0,
-    "nav": 95.2407888532397,
+    "nav": 95.25093268255314,
     "source": "selfcalc-blackrock"
   },
   "LQD": {
-    "date": "2026-12-22",
-    "shares": 338200000.0,
-    "nav": 103.11103569432282,
+    "date": "2026-12-24",
+    "shares": 342100000.0,
+    "nav": 103.24774481408909,
     "source": "selfcalc-blackrock"
   },
   "HYG": {
-    "date": "2026-12-22",
-    "shares": 246600000.0,
-    "nav": 77.38712179156532,
+    "date": "2026-12-24",
+    "shares": 253200000.0,
+    "nav": 75.78206975264607,
     "source": "selfcalc-blackrock"
   },
   "IEF": {
-    "date": "2026-12-22",
-    "shares": 496500000.0,
-    "nav": 90.31198567975831,
+    "date": "2026-12-24",
+    "shares": 493800000.0,
+    "nav": 90.5831193207574,
     "source": "selfcalc-blackrock"
   },
   "EFA": {
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "shares": 766200000.0,
-    "nav": 98.80057875926666,
+    "nav": 99.73233992269671,
     "source": "selfcalc-blackrock"
   },
   "EEM": {
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "shares": 468450000.0,
-    "nav": 56.61196781453733,
+    "nav": 56.83282580471762,
     "source": "selfcalc-blackrock"
   }
 }
