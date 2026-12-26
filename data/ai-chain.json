@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T08:30:42Z",
+  "fetched_at": "2026-12-26T08:05:57Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -1640,18 +1640,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2007-03-01",
+          "filing_date": "2007-05-16",
           "company": [
-            "HYPERION SOLUTIONS CORP  (CIK 0001001113)"
+            "AGILE SOFTWARE CORP  (CIK 0001088653)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2007-05-16",
+          "filing_date": "2007-03-01",
           "company": [
-            "AGILE SOFTWARE CORP  (CIK 0001088653)"
+            "HYPERION SOLUTIONS CORP  (CIK 0001001113)"
           ],
           "accession": null,
           "title": null
@@ -2067,18 +2067,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2003-12-18",
+          "filing_date": "2015-02-12",
           "company": [
-            "ACCLAIM ENTERTAINMENT INC  (CIK 0000804888)"
+            "MICROSOFT CORP  (MSFT)  (CIK 0000789019)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2015-02-12",
+          "filing_date": "2003-12-18",
           "company": [
-            "MICROSOFT CORP  (MSFT)  (CIK 0000789019)"
+            "ACCLAIM ENTERTAINMENT INC  (CIK 0000804888)"
           ],
           "accession": null,
           "title": null
@@ -2580,18 +2580,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2005-02-15",
+          "filing_date": "2013-05-30",
           "company": [
-            "AUDIBLE INC  (CIK 0001077926)"
+            "SPLUNK INC  (CIK 0001353283)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2013-05-30",
+          "filing_date": "2005-02-15",
           "company": [
-            "SPLUNK INC  (CIK 0001353283)"
+            "AUDIBLE INC  (CIK 0001077926)"
           ],
           "accession": null,
           "title": null
@@ -4273,7 +4273,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-09-14",
+          "filing_date": "2022-12-01",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4282,7 +4282,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2022-12-01",
+          "filing_date": "2026-09-14",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4453,7 +4453,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2012-11-29",
+          "filing_date": "2014-12-05",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4462,7 +4462,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2014-12-05",
+          "filing_date": "2012-11-29",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4633,7 +4633,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-12",
+          "filing_date": "2022-12-01",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
@@ -4642,7 +4642,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2022-12-01",
+          "filing_date": "2021-05-12",
           "company": [
             "AMAZON COM INC  (AMZN)  (CIK 0001018724)"
           ],
