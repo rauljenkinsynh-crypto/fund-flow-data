@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T18:21:31Z",
+  "fetched_at": "2026-12-29T09:02:26Z",
   "source_url": "https://etfiq.com/data/flows/daily/latest.json",
   "aggregates_url": "https://etfiq.com/data/flows/aggregates.json",
   "license": "Computed by ETFIQ. Free to use with attribution: ETFIQ (etfiq.com).",
@@ -7,12 +7,12 @@
   "asOf": "2026-12-24",
   "aggregatesAsOf": "2026-12-24",
   "daily": {
-    "funds": 3233,
-    "flowUsd": 2964358077,
-    "inflowsUsd": 10138705705,
+    "funds": 3292,
+    "flowUsd": 2973892077,
+    "inflowsUsd": 10148239705,
     "outflowsUsd": -7174347628,
-    "startNetAssetsUsd": 6707258554181,
-    "fundsIn": 537,
+    "startNetAssetsUsd": 6808835252962,
+    "fundsIn": 538,
     "fundsOut": 317
   },
   "dailyWindow": {
@@ -21,61 +21,61 @@
     "days": 1
   },
   "fundsPublished": 5207,
-  "fundsNotRead": 1797,
+  "fundsNotRead": 1725,
   "windows": {
     "1D": {
       "from": "2026-12-24",
       "to": "2026-12-24",
       "days": 1,
-      "flowUsd": 2964358077,
-      "fundsWithFlow": 3233,
+      "flowUsd": 2973892077,
+      "fundsWithFlow": 3292,
       "fundsTotal": 5417,
-      "flowAssetsUsd": 6903846338651,
+      "flowAssetsUsd": 6904412116157,
       "flowAssetsPct": 43.1,
-      "startAssetsUsd": 6808375222962
+      "startAssetsUsd": 6808835252962
     },
     "1W": {
       "from": "2026-12-18",
       "to": "2026-12-24",
       "days": 5,
-      "flowUsd": 70881260804,
-      "fundsWithFlow": 3931,
+      "flowUsd": 70891749441,
+      "fundsWithFlow": 3997,
       "fundsTotal": 5417,
-      "flowAssetsUsd": 10052295727870,
+      "flowAssetsUsd": 10053302159602,
       "flowAssetsPct": 62.8,
-      "startAssetsUsd": 9809441548174
+      "startAssetsUsd": 9810416062657
     },
     "1M": {
       "from": "2026-11-25",
       "to": "2026-12-24",
       "days": 21,
-      "flowUsd": 152404912086,
-      "fundsWithFlow": 3211,
+      "flowUsd": 152415431756,
+      "fundsWithFlow": 3209,
       "fundsTotal": 5417,
-      "flowAssetsUsd": 9536919103324,
+      "flowAssetsUsd": 9536916162808,
       "flowAssetsPct": 59.6,
-      "startAssetsUsd": 9179839391985
+      "startAssetsUsd": 9179833971037
     }
   },
   "byCategory": {
     "Stocks": {
-      "funds": 1194,
+      "funds": 1203,
       "flowUsd": 1039007616,
       "inflowsUsd": 4120305700,
       "outflowsUsd": -3081298084,
       "noDailyFlow": 77
     },
     "Unknown": {
-      "funds": 1562,
+      "funds": 1624,
       "flowUsd": -1437182511,
       "inflowsUsd": 1714264867,
       "outflowsUsd": -3151447378,
-      "noDailyFlow": 48
+      "noDailyFlow": 61
     },
     "Bonds": {
-      "funds": 572,
-      "flowUsd": 3132208782,
-      "inflowsUsd": 3983999660,
+      "funds": 573,
+      "flowUsd": 3141742782,
+      "inflowsUsd": 3993533660,
       "outflowsUsd": -851790878,
       "noDailyFlow": 43
     },
@@ -552,8 +552,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 77254007,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 23326544520,
+      "flowPct": 0.33
     },
     {
       "ticker": "IWF",
@@ -1272,8 +1272,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 25870513,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 3880576903,
+      "flowPct": 0.67
     },
     {
       "ticker": "XJAN",
@@ -2632,8 +2632,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 9744316,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 6319188800,
+      "flowPct": 0.15
     },
     {
       "ticker": "QJUN",
@@ -2654,6 +2654,16 @@
       "flowUsd": 9629937,
       "startNetAssetsUsd": 1805613198,
       "flowPct": 0.53
+    },
+    {
+      "ticker": "JIII",
+      "name": "Janus Henderson Income ETF",
+      "issuer": "Janus Henderson",
+      "category": "Bonds",
+      "status": "ok",
+      "flowUsd": 9534000,
+      "startNetAssetsUsd": 460030000,
+      "flowPct": 2.07
     },
     {
       "ticker": "UVXY",
@@ -2812,8 +2822,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 8638354,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1865884505,
+      "flowPct": 0.46
     },
     {
       "ticker": "NLR",
@@ -3462,8 +3472,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 5857060,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 7110470296,
+      "flowPct": 0.08
     },
     {
       "ticker": "SMCX",
@@ -3482,8 +3492,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 5732353,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 422474413,
+      "flowPct": 1.36
     },
     {
       "ticker": "UDOW",
@@ -3902,8 +3912,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": -4738423,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 16323865956,
+      "flowPct": -0.03
     },
     {
       "ticker": "BMNZ",
@@ -4212,8 +4222,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 4158641,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 3367459839,
+      "flowPct": 0.12
     },
     {
       "ticker": "PSQA",
@@ -4682,8 +4692,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": -3101397,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 638887689,
+      "flowPct": -0.49
     },
     {
       "ticker": "SCO",
@@ -4952,8 +4962,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 2752709,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 3793232490,
+      "flowPct": 0.07
     },
     {
       "ticker": "XSVN",
@@ -5602,8 +5612,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 2122654,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 292926302,
+      "flowPct": 0.72
     },
     {
       "ticker": "FPAG",
@@ -5872,8 +5882,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 1814964,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1927491288,
+      "flowPct": 0.09
     },
     {
       "ticker": "AIPO",
@@ -8232,8 +8242,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": -241748,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 105643885,
+      "flowPct": -0.23
     },
     {
       "ticker": "MST",
@@ -9152,8 +9162,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 876243020,
+      "flowPct": 0.0
     },
     {
       "ticker": "AGIQ",
@@ -9232,8 +9242,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 270523552,
+      "flowPct": 0.0
     },
     {
       "ticker": "AHBM",
@@ -9352,8 +9362,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 55800158,
+      "flowPct": 0.0
     },
     {
       "ticker": "AIVL",
@@ -9362,8 +9372,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 411947948,
+      "flowPct": 0.0
     },
     {
       "ticker": "AIX",
@@ -9976,6 +9986,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "AUGC",
+      "name": "Corgi U.S. Equities 10% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "AUGM",
       "name": "FT Vest U.S. Equity Max Buffer ETF - August",
       "issuer": "First Trust",
@@ -10060,6 +10080,16 @@
       "name": "Allspring Ultra Short Municipal ETF",
       "issuer": "Allspring",
       "category": "Bonds",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "AV",
+      "name": "Corgi Aerospace & Commercial Aviation ETF",
+      "issuer": "Corgi",
+      "category": null,
       "status": "ok",
       "flowUsd": 0,
       "startNetAssetsUsd": null,
@@ -10374,6 +10404,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 263811260,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "BAY",
+      "name": "Corgi Bay Area Based ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "BBAX",
@@ -11246,6 +11286,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "BREW",
+      "name": "Corgi Coffee & Energy Drinks ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "BRF",
       "name": "VanEck Brazil Small-Cap ETF",
       "issuer": "VanEck",
@@ -11662,8 +11712,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 81831073,
+      "flowPct": 0.0
     },
     {
       "ticker": "BTOT",
@@ -11846,6 +11896,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "BZZ",
+      "name": "Corgi Drones & Urban Air Mobility ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "CAAA",
       "name": "First Trust AAA CMBS ETF",
       "issuer": "First Trust",
@@ -11986,11 +12046,21 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "CAUG",
+      "name": "Corgi U.S. Equities 15% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "CBIL",
       "name": "Corgi 3-12 Month T-Bill ETF",
       "issuer": "Corgi",
       "category": "Bonds",
-      "status": "spans-sessions",
+      "status": "held",
       "flowUsd": null,
       "startNetAssetsUsd": null,
       "flowPct": null
@@ -12010,6 +12080,16 @@
       "name": "VanEck China Bond ETF",
       "issuer": "VanEck",
       "category": "Bonds",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "CBOT",
+      "name": "Corgi Robots & Humanoids ETF",
+      "issuer": "Corgi",
+      "category": null,
       "status": "ok",
       "flowUsd": 0,
       "startNetAssetsUsd": null,
@@ -12112,8 +12192,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 17294233,
+      "flowPct": 0.0
     },
     {
       "ticker": "CFIT",
@@ -12130,7 +12210,7 @@
       "name": "Corgi 0-3 Month T-Bill ETF",
       "issuer": "Corgi",
       "category": "Bonds",
-      "status": "spans-sessions",
+      "status": "held",
       "flowUsd": null,
       "startNetAssetsUsd": null,
       "flowPct": null
@@ -12220,7 +12300,7 @@
       "name": "Corgi 0-5 Year High Yield Corporate Bond ETF",
       "issuer": "Corgi",
       "category": "Bonds",
-      "status": "spans-sessions",
+      "status": "held",
       "flowUsd": null,
       "startNetAssetsUsd": null,
       "flowPct": null
@@ -12230,7 +12310,7 @@
       "name": "Corgi 3-7 Year Treasury Bond ETF",
       "issuer": "Corgi",
       "category": "Bonds",
-      "status": "spans-sessions",
+      "status": "held",
       "flowUsd": null,
       "startNetAssetsUsd": null,
       "flowPct": null
@@ -12270,8 +12350,28 @@
       "name": "Corgi 1-5 Year Investment Grade Corporate Bond ETF",
       "issuer": "Corgi",
       "category": "Bonds",
-      "status": "spans-sessions",
+      "status": "held",
       "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "CJUL",
+      "name": "Corgi U.S. Equities 15% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "CJUN",
+      "name": "Corgi U.S. Equities 15% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
       "startNetAssetsUsd": null,
       "flowPct": null
     },
@@ -12314,6 +12414,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 2069943834,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "CMAY",
+      "name": "Corgi U.S. Equities 15% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "CMBS",
@@ -12546,6 +12656,16 @@
       "flowPct": null
     },
     {
+      "ticker": "CQTM",
+      "name": "Corgi Quantum Computing ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "CRAM",
       "name": "Defiance China Memory ETF",
       "issuer": "Defiance",
@@ -12746,6 +12866,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "CTAU",
+      "name": "Corgi U.S. Equities 30% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "CTEC",
       "name": "Global X ClimateTech ETF",
       "issuer": "Global X",
@@ -12756,11 +12886,41 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "CTJL",
+      "name": "Corgi U.S. Equities 30% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "CTJN",
+      "name": "Corgi U.S. Equities 30% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "CTMA",
+      "name": "Corgi U.S. Equities 30% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "CUST",
       "name": "Corgi 1-3 Year Treasury Bond ETF",
       "issuer": "Corgi",
       "category": "Bonds",
-      "status": "spans-sessions",
+      "status": "held",
       "flowUsd": null,
       "startNetAssetsUsd": null,
       "flowPct": null
@@ -12842,8 +13002,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 349835128,
+      "flowPct": 0.0
     },
     {
       "ticker": "CZA",
@@ -13192,8 +13352,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 407847147,
+      "flowPct": 0.0
     },
     {
       "ticker": "DDM",
@@ -13342,8 +13502,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1442446873,
+      "flowPct": 0.0
     },
     {
       "ticker": "DECP",
@@ -13452,8 +13612,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 165274805,
+      "flowPct": 0.0
     },
     {
       "ticker": "DEXC",
@@ -13492,8 +13652,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 149185710,
+      "flowPct": 0.0
     },
     {
       "ticker": "DFEB",
@@ -13572,8 +13732,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 397924403,
+      "flowPct": 0.0
     },
     {
       "ticker": "DFSB",
@@ -13722,8 +13882,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 135027719,
+      "flowPct": 0.0
     },
     {
       "ticker": "DGRS",
@@ -13732,8 +13892,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 351931225,
+      "flowPct": 0.0
     },
     {
       "ticker": "DGS",
@@ -13742,8 +13902,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1492670212,
+      "flowPct": 0.0
     },
     {
       "ticker": "DHDG",
@@ -13762,8 +13922,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1574694584,
+      "flowPct": 0.0
     },
     {
       "ticker": "DIM",
@@ -13772,8 +13932,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 156684763,
+      "flowPct": 0.0
     },
     {
       "ticker": "DINT",
@@ -13784,6 +13944,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 231244000,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "DIPR",
+      "name": "Corgi Space & Satellite Communications ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "DIPS",
@@ -13962,8 +14132,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 937674498,
+      "flowPct": 0.0
     },
     {
       "ticker": "DMAX",
@@ -14032,6 +14202,16 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
+      "startNetAssetsUsd": 472498010,
+      "flowPct": 0.0
+    },
+    {
+      "ticker": "DOCK",
+      "name": "Corgi Ports, Rail & Freight ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
       "startNetAssetsUsd": null,
       "flowPct": null
     },
@@ -14042,8 +14222,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 793337182,
+      "flowPct": 0.0
     },
     {
       "ticker": "DQDE",
@@ -14182,8 +14362,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1622644355,
+      "flowPct": 0.0
     },
     {
       "ticker": "DTEC",
@@ -14202,8 +14382,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 622897478,
+      "flowPct": 0.0
     },
     {
       "ticker": "DTRE",
@@ -14352,8 +14532,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 633875964,
+      "flowPct": 0.0
     },
     {
       "ticker": "DWMF",
@@ -14362,8 +14542,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 33333093,
+      "flowPct": 0.0
     },
     {
       "ticker": "DWUS",
@@ -14792,8 +14972,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 119828532,
+      "flowPct": 0.0
     },
     {
       "ticker": "ELFY",
@@ -14812,6 +14992,16 @@
       "category": "Allocation",
       "status": "spans-sessions",
       "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "EMAU",
+      "name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
       "startNetAssetsUsd": null,
       "flowPct": null
     },
@@ -14842,8 +15032,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 85824450,
+      "flowPct": 0.0
     },
     {
       "ticker": "EMCR",
@@ -14926,6 +15116,26 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "EMJL",
+      "name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "EMJN",
+      "name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "EMLC",
       "name": "VanEck J.P. Morgan EM Local Currency Bond ETF",
       "issuer": "VanEck",
@@ -14952,6 +15162,16 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
+      "startNetAssetsUsd": 172355728,
+      "flowPct": 0.0
+    },
+    {
+      "ticker": "EMMY",
+      "name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
       "startNetAssetsUsd": null,
       "flowPct": null
     },
@@ -15102,8 +15322,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1601860166,
+      "flowPct": 0.0
     },
     {
       "ticker": "EPU",
@@ -15322,8 +15542,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 65981327,
+      "flowPct": 0.0
     },
     {
       "ticker": "EUDV",
@@ -15656,6 +15876,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "EYES",
+      "name": "Corgi Data & Surveillance ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "EYLD",
       "name": "Cambria Emerging Shareholder Yield ETF",
       "issuer": "Cambria",
@@ -15712,8 +15942,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 904231721,
+      "flowPct": 0.0
     },
     {
       "ticker": "EZU",
@@ -15944,6 +16174,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 25303666,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "FDRS",
+      "name": "Founder-Led ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "FDRX",
@@ -17286,6 +17526,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "GASZ",
+      "name": "Corgi Natural Gas Power & Turbines ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "GAUG",
       "name": "FT Vest U.S. Equity Moderate Buffer ETF - August",
       "issuer": "First Trust",
@@ -17322,8 +17572,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 113504030,
+      "flowPct": 0.0
     },
     {
       "ticker": "GDX",
@@ -17506,6 +17756,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "GLAM",
+      "name": "Corgi Beauty, Skincare & Aesthetics ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "GLBL",
       "name": "Pacer MSCI World Industry Advantage ETF",
       "issuer": "Pacer",
@@ -17644,6 +17904,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 421787219,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "GNMX",
+      "name": "Corgi Genomics & Precision Medicine ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "GNOV",
@@ -18076,6 +18346,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "HAUG",
+      "name": "Corgi U.S. Equities 100% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "HAUZ",
       "name": "Xtrackers International Real Estate ETF",
       "issuer": "Xtrackers",
@@ -18192,8 +18472,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1786797461,
+      "flowPct": 0.0
     },
     {
       "ticker": "HEEM",
@@ -18396,6 +18676,36 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "HJLY",
+      "name": "Corgi U.S. Equities 100% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "HJUN",
+      "name": "Corgi U.S. Equities 100% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "HMAY",
+      "name": "Corgi U.S. Equities 100% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "HODL",
       "name": "VanEck Bitcoin ETF",
       "issuer": "VanEck",
@@ -18504,6 +18814,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 2233530000,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "HULL",
+      "name": "Corgi Shipping & Global Logistics ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "HUMN",
@@ -18642,8 +18962,8 @@
       "category": "Allocation",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 41641482,
+      "flowPct": 0.0
     },
     {
       "ticker": "HYLS",
@@ -18692,8 +19012,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 342719523,
+      "flowPct": 0.0
     },
     {
       "ticker": "IAI",
@@ -19216,6 +19536,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "IDAU",
+      "name": "Corgi International Developed Equities 15% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "IDEF",
       "name": "iShares Defense Industrials Active ETF",
       "issuer": "iShares",
@@ -19246,6 +19576,26 @@
       "flowPct": null
     },
     {
+      "ticker": "IDJL",
+      "name": "Corgi International Developed Equities 15% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "IDJN",
+      "name": "Corgi International Developed Equities 15% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "IDLV",
       "name": "Invesco S&P International Developed Low Volatility ETF",
       "issuer": "Invesco",
@@ -19262,6 +19612,16 @@
       "category": "Stocks",
       "status": "spans-sessions",
       "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "IDMY",
+      "name": "Corgi International Developed Equities 15% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
       "startNetAssetsUsd": null,
       "flowPct": null
     },
@@ -19562,8 +19922,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 2105786231,
+      "flowPct": 0.0
     },
     {
       "ticker": "IHY",
@@ -19752,8 +20112,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 5831934,
+      "flowPct": 0.0
     },
     {
       "ticker": "INDQ",
@@ -19982,8 +20342,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 636197726,
+      "flowPct": 0.0
     },
     {
       "ticker": "IQDY",
@@ -20896,6 +21256,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "JOUL",
+      "name": "Corgi High Voltage Grid Equipment ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "JOYT",
       "name": "JPMorgan Equity and Options Total Return ETF",
       "issuer": "JPMorgan",
@@ -21096,6 +21466,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "JULC",
+      "name": "Corgi U.S. Equities 10% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "JULH",
       "name": "Innovator Premium Income 20 Barrier ETF - July",
       "issuer": "Innovator",
@@ -21184,6 +21564,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 35957043,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "JUNC",
+      "name": "Corgi U.S. Equities 10% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "JUNP",
@@ -21816,6 +22206,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "KYC",
+      "name": "Corgi Digital Banking & Fintech Infrastructure ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "LABX",
       "name": "Tradr 2X Long ALAB Daily ETF",
       "issuer": "Tradr",
@@ -21848,6 +22248,16 @@
     {
       "ticker": "LASC",
       "name": "Corgi LASR 2x Daily ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "LATR",
+      "name": "Corgi Buy Now Pay Later ETF",
       "issuer": "Corgi",
       "category": null,
       "status": "ok",
@@ -22554,6 +22964,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 160107502,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "MAYC",
+      "name": "Corgi U.S. Equities 10% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "MAYM",
@@ -23282,8 +23702,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 76870262,
+      "flowPct": 0.0
     },
     {
       "ticker": "MTRA",
@@ -23936,6 +24356,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "NYNY",
+      "name": "Corgi NYC Based ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "OACP",
       "name": "OneAscent Core Plus Bond ETF",
       "issuer": "OneAscent",
@@ -24136,6 +24566,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "ODDZ",
+      "name": "Corgi Sports Betting & Gambling ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "OEF",
       "name": "iShares S&P 100 ETF",
       "issuer": "iShares",
@@ -24312,8 +24752,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 282165871,
+      "flowPct": 0.0
     },
     {
       "ticker": "OPPG",
@@ -24322,8 +24762,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 51716364,
+      "flowPct": 0.0
     },
     {
       "ticker": "OPPJ",
@@ -24332,8 +24772,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 289276033,
+      "flowPct": 0.0
     },
     {
       "ticker": "OPTO",
@@ -24424,6 +24864,96 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 759963209,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "OVB",
+      "name": "Overlay Shares Core Bond ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OVF",
+      "name": "Overlay Shares Foreign Equity ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OVL",
+      "name": "Overlay Shares Large Cap Equity ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OVLH",
+      "name": "Overlay Shares Hedged Large Cap Equity ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OVM",
+      "name": "Overlay Shares Municipal Bond ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OVQ",
+      "name": "Overlay Shares Nasdaq 100 Income ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OVS",
+      "name": "Overlay Shares Small Cap Equity ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OVT",
+      "name": "Overlay Shares Short Term Bond ETF",
+      "issuer": "Overlay Shares",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "OWN",
+      "name": "Inside Ownership 100 ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "OZEM",
@@ -26156,6 +26686,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "PTNT",
+      "name": "Corgi IP Licensing & Royalties ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "PUI",
       "name": "Invesco Dorsey Wright Utilities Momentum ETF",
       "issuer": "Invesco",
@@ -26364,6 +26904,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 70311725,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "QAU",
+      "name": "Corgi Growth & Technology 10% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "QBER",
@@ -26672,8 +27222,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 3331479929,
+      "flowPct": 0.0
     },
     {
       "ticker": "QHY",
@@ -26682,8 +27232,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 247225797,
+      "flowPct": 0.0
     },
     {
       "ticker": "QIG",
@@ -26692,8 +27242,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 17048967,
+      "flowPct": 0.0
     },
     {
       "ticker": "QINT",
@@ -26714,6 +27264,26 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 38869985,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "QJL",
+      "name": "Corgi Growth & Technology 10% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "QJN",
+      "name": "Corgi Growth & Technology 10% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "QLDY",
@@ -26782,8 +27352,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 2218958,
+      "flowPct": 0.0
     },
     {
       "ticker": "QMMY",
@@ -26800,6 +27370,16 @@
       "name": "Alpha Architect U.S. Quantitative Momentum ETF",
       "issuer": "Alpha Architect",
       "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "QMY",
+      "name": "Corgi Growth & Technology 10% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
       "status": "ok",
       "flowUsd": 0,
       "startNetAssetsUsd": null,
@@ -26852,6 +27432,16 @@
       "category": "Stocks",
       "status": "spans-sessions",
       "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "QQAU",
+      "name": "Corgi Growth & Technology 15% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
       "startNetAssetsUsd": null,
       "flowPct": null
     },
@@ -26916,6 +27506,26 @@
       "flowPct": null
     },
     {
+      "ticker": "QQJL",
+      "name": "Corgi Growth & Technology 15% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "QQJN",
+      "name": "Corgi Growth & Technology 15% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "QQLV",
       "name": "Invesco QQQ Low Volatility ETF",
       "issuer": "Invesco",
@@ -26930,6 +27540,16 @@
       "name": "Invesco ESG NASDAQ 100 ETF",
       "issuer": "Invesco",
       "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "QQMY",
+      "name": "Corgi Growth & Technology 15% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
       "status": "ok",
       "flowUsd": 0,
       "startNetAssetsUsd": null,
@@ -27072,8 +27692,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 42784700,
+      "flowPct": 0.0
     },
     {
       "ticker": "QSIX",
@@ -27092,8 +27712,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 23861515,
+      "flowPct": 0.0
     },
     {
       "ticker": "QSOL",
@@ -28256,6 +28876,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "SCAU",
+      "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - August Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "SCDS",
       "name": "JPMorgan Fundamental Data Science Small Core ETF",
       "issuer": "JPMorgan",
@@ -28296,6 +28926,26 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "SCJL",
+      "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - July Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
+      "ticker": "SCJN",
+      "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - June Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "SCLZ",
       "name": "Swan Enhanced Dividend Income ETF",
       "issuer": "Swan",
@@ -28304,6 +28954,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 18931404,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "SCMY",
+      "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "SCOW",
@@ -28552,8 +29212,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 69932216,
+      "flowPct": 0.0
     },
     {
       "ticker": "SHDG",
@@ -29684,6 +30344,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 8976859,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "STYL",
+      "name": "Corgi Lifestyle Brands ETF",
+      "issuer": "Corgi",
+      "category": "Stocks",
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "SUIL",
@@ -31582,8 +32252,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1187916948,
+      "flowPct": 0.0
     },
     {
       "ticker": "UNL",
@@ -31802,8 +32472,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 392034044,
+      "flowPct": 0.0
     },
     {
       "ticker": "USEP",
@@ -31862,8 +32532,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 5745018,
+      "flowPct": 0.0
     },
     {
       "ticker": "USL",
@@ -31912,8 +32582,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 162296601,
+      "flowPct": 0.0
     },
     {
       "ticker": "USMX",
@@ -31972,8 +32642,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 22447382,
+      "flowPct": 0.0
     },
     {
       "ticker": "UST",
@@ -32392,8 +33062,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 185685261,
+      "flowPct": 0.0
     },
     {
       "ticker": "WAR",
@@ -32414,6 +33084,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 41502545,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "WATS",
+      "name": "Corgi Battery Energy Storage Systems ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "WCME",
@@ -32452,8 +33132,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 7319085,
+      "flowPct": 0.0
     },
     {
       "ticker": "WDAI",
@@ -32492,8 +33172,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 79807106,
+      "flowPct": 0.0
     },
     {
       "ticker": "WDGF",
@@ -32502,8 +33182,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 5584768,
+      "flowPct": 0.0
     },
     {
       "ticker": "WDIG",
@@ -32512,8 +33192,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 2797380,
+      "flowPct": 0.0
     },
     {
       "ticker": "WDNA",
@@ -32522,8 +33202,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 5162282,
+      "flowPct": 0.0
     },
     {
       "ticker": "WDRN",
@@ -32532,8 +33212,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 15808829,
+      "flowPct": 0.0
     },
     {
       "ticker": "WDTE",
@@ -32572,8 +33252,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 127469430,
+      "flowPct": 0.0
     },
     {
       "ticker": "WISE",
@@ -32606,6 +33286,16 @@
       "flowPct": 0.0
     },
     {
+      "ticker": "WNDR",
+      "name": "Corgi Travel & Leisure ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
+    },
+    {
       "ticker": "WOOD",
       "name": "iShares Global Timber & Forestry ETF",
       "issuer": "iShares",
@@ -32619,6 +33309,16 @@
       "ticker": "WQTM",
       "name": "WisdomTree Quantum Computing Fund",
       "issuer": "WisdomTree",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": 292462591,
+      "flowPct": 0.0
+    },
+    {
+      "ticker": "WR",
+      "name": "Corgi U.S. War Machine ETF",
+      "issuer": "Corgi",
       "category": null,
       "status": "ok",
       "flowUsd": 0,
@@ -32642,8 +33342,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1273465,
+      "flowPct": 0.0
     },
     {
       "ticker": "WTAI",
@@ -32652,8 +33352,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 590897855,
+      "flowPct": 0.0
     },
     {
       "ticker": "WTLS",
@@ -32662,8 +33362,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 19660500,
+      "flowPct": 0.0
     },
     {
       "ticker": "WTMF",
@@ -32672,8 +33372,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 258017353,
+      "flowPct": 0.0
     },
     {
       "ticker": "WTMU",
@@ -32682,8 +33382,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 8881570,
+      "flowPct": 0.0
     },
     {
       "ticker": "WTMY",
@@ -32692,8 +33392,8 @@
       "category": "Bonds",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 4774955,
+      "flowPct": 0.0
     },
     {
       "ticker": "WTPI",
@@ -32702,8 +33402,8 @@
       "category": null,
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 552935250,
+      "flowPct": 0.0
     },
     {
       "ticker": "WTRE",
@@ -32712,8 +33412,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 14063299,
+      "flowPct": 0.0
     },
     {
       "ticker": "WUGI",
@@ -32764,6 +33464,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 5002092,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "XA",
+      "name": "Corgi AI Cybersecurity ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "spans-sessions",
+      "flowUsd": null,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "XAGI",
@@ -32902,8 +33612,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 66836620,
+      "flowPct": 0.0
     },
     {
       "ticker": "XCCC",
@@ -33502,8 +34212,8 @@
       "category": "Stocks",
       "status": "ok",
       "flowUsd": 0,
-      "startNetAssetsUsd": null,
-      "flowPct": null
+      "startNetAssetsUsd": 1861580247,
+      "flowPct": 0.0
     },
     {
       "ticker": "XSPC",
@@ -33904,6 +34614,16 @@
       "flowUsd": 0,
       "startNetAssetsUsd": 49776000,
       "flowPct": 0.0
+    },
+    {
+      "ticker": "YUNG",
+      "name": "Corgi Longevity Consumer ETF",
+      "issuer": "Corgi",
+      "category": null,
+      "status": "ok",
+      "flowUsd": 0,
+      "startNetAssetsUsd": null,
+      "flowPct": null
     },
     {
       "ticker": "YYY",
