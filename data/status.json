@@ -1,6 +1,12 @@
 {
-  "fetched_at": "2026-12-29T09:02:26Z",
+  "fetched_at": "2026-12-29T10:18:21Z",
   "sources": {
+    "etf-flows": {
+      "status": "ok",
+      "error": null,
+      "fetched_at": "2026-12-29T10:18:04Z",
+      "last_ok": "2026-12-29T10:18:21Z"
+    },
     "ici": {
       "status": "ok",
       "error": null,
@@ -60,12 +66,6 @@
       "error": null,
       "fetched_at": "2026-12-29T09:02:04Z",
       "last_ok": "2026-12-29T09:02:09Z"
-    },
-    "etf-flows": {
-      "status": "ok",
-      "error": null,
-      "fetched_at": "2026-12-29T09:02:09Z",
-      "last_ok": "2026-12-29T09:02:25Z"
     },
     "etfiq": {
       "status": "ok",
