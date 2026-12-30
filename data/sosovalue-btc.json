@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T09:02:02Z",
+  "fetched_at": "2026-12-30T08:56:24Z",
   "source_url": "https://openapi.sosovalue.com/openapi/v1/etfs/summary-history?symbol=BTC&country_code=US&limit=50",
   "rows": [
     {
@@ -7,140 +7,147 @@
       "net_flow_usd": -423452006.6,
       "total_value_traded_usd": 2987517729.0,
       "total_net_assets_usd": 68945163692.96976,
-      "cum_net_inflow_usd": 50776475849.708
+      "cum_net_inflow_usd": 50792824123.208
     },
     {
       "date": "2026-12-01",
       "net_flow_usd": -314401135.09999967,
       "total_value_traded_usd": 2292855980.1,
       "total_net_assets_usd": 71463984621.07755,
-      "cum_net_inflow_usd": 50462074714.608
+      "cum_net_inflow_usd": 50478422988.108
     },
     {
       "date": "2026-12-02",
       "net_flow_usd": 190241618.55000004,
       "total_value_traded_usd": 1304851253.8,
       "total_net_assets_usd": 70681041196.12656,
-      "cum_net_inflow_usd": 50652316333.158
+      "cum_net_inflow_usd": 50668664606.658
     },
     {
       "date": "2026-12-03",
       "net_flow_usd": -715607611.595,
       "total_value_traded_usd": 10854714758.0,
       "total_net_assets_usd": 61183659110.891716,
-      "cum_net_inflow_usd": 49936708721.562996
+      "cum_net_inflow_usd": 49953056995.062996
     },
     {
       "date": "2026-12-04",
       "net_flow_usd": -535599577.09,
       "total_value_traded_usd": 6172005578.0,
       "total_net_assets_usd": 56037941070.57104,
-      "cum_net_inflow_usd": 49401109144.473
+      "cum_net_inflow_usd": 49417457417.973
     },
     {
       "date": "2026-12-07",
       "net_flow_usd": 213878751.425,
       "total_value_traded_usd": 5379288044.0,
       "total_net_assets_usd": 55452370763.03984,
-      "cum_net_inflow_usd": 49614987895.897995
+      "cum_net_inflow_usd": 49631336169.397995
     },
     {
       "date": "2026-12-08",
       "net_flow_usd": 418131502.25,
       "total_value_traded_usd": 3787279163.3,
       "total_net_assets_usd": 55863269118.43868,
-      "cum_net_inflow_usd": 50033119398.147995
+      "cum_net_inflow_usd": 50049467671.647995
     },
     {
       "date": "2026-12-09",
       "net_flow_usd": 177114317.85,
       "total_value_traded_usd": 4783077497.2,
       "total_net_assets_usd": 58719278259.5304,
-      "cum_net_inflow_usd": 50210233715.998
+      "cum_net_inflow_usd": 50226581989.498
     },
     {
       "date": "2026-12-10",
       "net_flow_usd": -41051553.135,
       "total_value_traded_usd": 2405874715.9,
       "total_net_assets_usd": 55758472345.14864,
-      "cum_net_inflow_usd": 50169182162.863
+      "cum_net_inflow_usd": 50185530436.363
     },
     {
       "date": "2026-12-11",
       "net_flow_usd": -197185479.0,
       "total_value_traded_usd": 1898915004.2,
       "total_net_assets_usd": 54512034178.13104,
-      "cum_net_inflow_usd": 49971996683.863
+      "cum_net_inflow_usd": 49988344957.363
     },
     {
       "date": "2026-12-14",
       "net_flow_usd": -293098053.76,
       "total_value_traded_usd": 1723945747.6,
       "total_net_assets_usd": 54255003881.70832,
-      "cum_net_inflow_usd": 49678898630.103
+      "cum_net_inflow_usd": 49695246903.603
     },
     {
       "date": "2026-12-15",
       "net_flow_usd": -250804207.7,
       "total_value_traded_usd": 2230802742.6,
       "total_net_assets_usd": 52619953333.62648,
-      "cum_net_inflow_usd": 49428094422.403
+      "cum_net_inflow_usd": 49444442695.903
     },
     {
       "date": "2026-12-16",
       "net_flow_usd": -281630563.625,
       "total_value_traded_usd": 2305958445.6,
       "total_net_assets_usd": 50469016527.55128,
-      "cum_net_inflow_usd": 49146463858.778
+      "cum_net_inflow_usd": 49162812132.278
     },
     {
       "date": "2026-12-17",
       "net_flow_usd": -89352004.25,
       "total_value_traded_usd": 2212769628.0,
       "total_net_assets_usd": 52968532847.603035,
-      "cum_net_inflow_usd": 49057111854.528
+      "cum_net_inflow_usd": 49073460128.028
     },
     {
       "date": "2026-12-18",
       "net_flow_usd": 12551830.025,
       "total_value_traded_usd": 1900215193.0,
       "total_net_assets_usd": 52509380692.22432,
-      "cum_net_inflow_usd": 49069663684.553
+      "cum_net_inflow_usd": 49086011958.053
     },
     {
       "date": "2026-12-21",
       "net_flow_usd": -216714055.46,
       "total_value_traded_usd": 2211797033.8,
       "total_net_assets_usd": 51191141902.8078,
-      "cum_net_inflow_usd": 48852949629.092995
+      "cum_net_inflow_usd": 48869297902.592995
     },
     {
       "date": "2026-12-22",
       "net_flow_usd": -77383930.04,
       "total_value_traded_usd": 2905960000.4,
       "total_net_assets_usd": 53009223980.25208,
-      "cum_net_inflow_usd": 48775565699.053
+      "cum_net_inflow_usd": 48791913972.553
     },
     {
       "date": "2026-12-23",
       "net_flow_usd": 19824230.63,
       "total_value_traded_usd": 2112643043.0,
       "total_net_assets_usd": 53984058128.46164,
-      "cum_net_inflow_usd": 48795389929.683
+      "cum_net_inflow_usd": 48811738203.183
     },
     {
       "date": "2026-12-24",
       "net_flow_usd": 281710395.5,
       "total_value_traded_usd": 2512010032.1,
       "total_net_assets_usd": 55703178935.742,
-      "cum_net_inflow_usd": 49077100325.183
+      "cum_net_inflow_usd": 49093448598.683
     },
     {
       "date": "2026-12-28",
       "net_flow_usd": 147869616.0,
       "total_value_traded_usd": 1408224818.8,
       "total_net_assets_usd": 56117895732.1328,
-      "cum_net_inflow_usd": 49224969941.183
+      "cum_net_inflow_usd": 49241318214.683
+    },
+    {
+      "date": "2026-12-29",
+      "net_flow_usd": -12616620.925,
+      "total_value_traded_usd": 1336504532.9,
+      "total_net_assets_usd": 55261385884.86432,
+      "cum_net_inflow_usd": 49228701593.757996
     }
   ],
   "symbol": "BTC",

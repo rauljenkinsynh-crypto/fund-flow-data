@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T09:02:00Z",
+  "fetched_at": "2026-12-30T08:56:21Z",
   "source_url": "https://www.ici.org/topics/weekly-estimated-flow-reports",
   "rows": [
     {
@@ -17,23 +17,6 @@
         "Municipal": -439.0,
         "Commodity": 289.0,
         "Total": 47749.0
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "report": "etf",
-      "total": 77140.0,
-      "unit": "USD millions",
-      "categories": {
-        "Equity": 75061.0,
-        "Domestic": 53334.0,
-        "World": 21728.0,
-        "Hybrid": -58.0,
-        "Bond": 1848.0,
-        "Taxable": 2330.0,
-        "Municipal": -482.0,
-        "Commodity": 289.0,
-        "Total": 77140.0
       }
     },
     {
@@ -236,18 +219,18 @@
     {
       "date": "2026-12-16",
       "report": "etf",
-      "total": 59161.0,
+      "total": 59162.0,
       "unit": "USD millions",
       "categories": {
-        "Equity": 48184.0,
-        "Domestic": 28191.0,
+        "Equity": 48185.0,
+        "Domestic": 28192.0,
         "World": 19993.0,
         "Hybrid": -100.0,
         "Bond": 12988.0,
         "Taxable": 9530.0,
         "Municipal": 3458.0,
         "Commodity": -1911.0,
-        "Total": 59161.0
+        "Total": 59162.0
       }
     },
     {
@@ -278,6 +261,23 @@
         "Prime": 1227.19,
         "Tax-exempt": 164.33,
         "Total": 8067.56
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "report": "etf",
+      "total": 91838.0,
+      "unit": "USD millions",
+      "categories": {
+        "Equity": 72389.0,
+        "Domestic": 50501.0,
+        "World": 21889.0,
+        "Hybrid": -190.0,
+        "Bond": 17325.0,
+        "Taxable": 12823.0,
+        "Municipal": 4503.0,
+        "Commodity": 2313.0,
+        "Total": 91838.0
       }
     },
     {
