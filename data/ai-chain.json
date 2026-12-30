@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T08:56:32Z",
+  "fetched_at": "2026-12-30T23:11:49Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -348,15 +348,6 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-04-21",
-          "company": [
-            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
           "filing_date": "2025-05-19",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
@@ -367,6 +358,15 @@
         {
           "form": "8-K",
           "filing_date": "2026-06-11",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-04-21",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -690,15 +690,6 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-09-22",
-          "company": [
-            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
           "filing_date": "2025-12-11",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
@@ -708,7 +699,7 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-06-18",
+          "filing_date": "2026-09-22",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -718,6 +709,15 @@
         {
           "form": "8-K",
           "filing_date": "2026-04-14",
+          "company": [
+            "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-06-18",
           "company": [
             "CoreWeave, Inc.  (CRWV)  (CIK 0001769628)"
           ],
@@ -3117,6 +3117,60 @@
         },
         {
           "form": "8-K",
+          "filing_date": "2025-11-06",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-08-10",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-08-10",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-05-01",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2025-11-06",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-02-13",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
           "filing_date": "2026-08-10",
           "company": [
             "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
@@ -3153,60 +3207,6 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2025-11-06",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2026-02-13",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2026-08-10",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2025-11-06",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2026-08-10",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2025-05-01",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
           "filing_date": "2026-08-10",
           "company": [
             "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
@@ -3261,6 +3261,15 @@
         },
         {
           "form": "8-K",
+          "filing_date": "2025-11-06",
+          "company": [
+            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
           "filing_date": "2026-02-13",
           "company": [
             "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
@@ -3282,15 +3291,6 @@
           "filing_date": "2026-08-10",
           "company": [
             "Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
-          "filing_date": "2025-11-06",
-          "company": [
-            "Alphabet Inc.  (GOOG, GOOGL)  (CIK 0001652044)"
           ],
           "accession": null,
           "title": null

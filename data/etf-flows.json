@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "TickerInside / 自算（BlackRock、SSGA、VanEck 发行商文件；新浪 QQQ/VOO 份额、SOXX/TLT/IBIT 交叉核对） / Farside（BTC/ETH ETF）",
   "source_url": "https://tickerinside.com/api/v1/etf-flows/series.json",
-  "fetched_at_utc": "2026-12-30T10:09:34Z",
+  "fetched_at_utc": "2026-12-30T23:12:12Z",
   "status": "live",
   "attribution": {
     "credit": "TickerInside",
@@ -285,7 +285,7 @@
           "source": "selfcalc-blackrock"
         }
       ],
-      "note": "pct 按快照日总资产现算（快照截至 2026-12-29，流量日 2026-12-28）。；新浪交叉核对盘中跳过快照（当前美东 05:09 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "pct 按快照日总资产现算（快照截至 2026-12-29，流量日 2026-12-28）。；新浪交叉核对：快照日期与主源不一致（新浪 2026-12-30，主源 2026-12-29），未比对；数未改。"
     },
     {
       "ticker": "SMH",
@@ -418,14 +418,14 @@
     },
     {
       "ticker": "VOO",
-      "date_et": "2026-12-16",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 10354.6258,
-      "pct_of_aum": null,
+      "date_et": "2026-12-30",
+      "daily_flow_usd_100m": -270.4854,
+      "aum_usd_100m": 10586.3113,
+      "pct_of_aum": -2.555,
       "flag_over_5pct": false,
       "source": "selfcalc-sina",
-      "as_of_date": "2026-12-16",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-30",
+      "status": "live",
       "daily": [
         {
           "date": "2026-12-02",
@@ -456,9 +456,14 @@
           "date": "2026-12-16",
           "flow_usd_100m": 0.0,
           "source": "selfcalc-sina"
+        },
+        {
+          "date": "2026-12-30",
+          "flow_usd_100m": -270.4854,
+          "source": "selfcalc-sina"
         }
       ],
-      "note": "新浪盘中跳过快照（当前美东 05:09 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "SPY",
@@ -721,14 +726,14 @@
     },
     {
       "ticker": "QQQ",
-      "date_et": "2026-12-16",
-      "daily_flow_usd_100m": null,
-      "aum_usd_100m": 4461.0791,
-      "pct_of_aum": null,
+      "date_et": "2026-12-30",
+      "daily_flow_usd_100m": 31.1378,
+      "aum_usd_100m": 4706.4945,
+      "pct_of_aum": 0.6616,
       "flag_over_5pct": false,
       "source": "selfcalc-sina",
-      "as_of_date": "2026-12-16",
-      "status": "unmeasured",
+      "as_of_date": "2026-12-30",
+      "status": "live",
       "daily": [
         {
           "date": "2026-12-02",
@@ -759,9 +764,14 @@
           "date": "2026-12-16",
           "flow_usd_100m": 0.0,
           "source": "selfcalc-sina"
+        },
+        {
+          "date": "2026-12-30",
+          "flow_usd_100m": 31.1378,
+          "source": "selfcalc-sina"
         }
       ],
-      "note": "新浪盘中跳过快照（当前美东 05:09 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。；pct 为 null，flag_over_5pct 记 false。"
+      "note": ""
     },
     {
       "ticker": "IBIT",
@@ -1075,7 +1085,7 @@
           "source": "farside"
         }
       ],
-      "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 05:09 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "单位假设未验证（Farside 表格数值为百万美元，daily_flow_usd_100m = 该值/100）；Farside 未给 AUM，pct 未算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对份额快照 1,241,960,000（2026-12-30，仅存快照、未算流量，未动 Farside 数）。"
     },
     {
       "ticker": "XLP",
@@ -2494,7 +2504,7 @@
           "source": "selfcalc-blackrock"
         }
       ],
-      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对盘中跳过快照（当前美东 05:09 未收盘，字段 1 不是收盘价，流量只能用收盘价算）。"
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。；新浪交叉核对：快照日期与主源不一致（新浪 2026-12-30，主源 2026-12-29），未比对；数未改。"
     },
     {
       "ticker": "GLD",
@@ -2628,13 +2638,13 @@
     {
       "ticker": "XLB",
       "date_et": "2026-12-29",
-      "daily_flow_usd_100m": 0.0,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 77.9812,
-      "pct_of_aum": 0.0,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-29",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2727,18 +2737,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLC",
       "date_et": "2026-12-29",
-      "daily_flow_usd_100m": 1.7397,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 242.1643,
-      "pct_of_aum": 0.7184,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-29",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2831,18 +2841,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLF",
       "date_et": "2026-12-29",
-      "daily_flow_usd_100m": 0.7273,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 494.2994,
-      "pct_of_aum": 0.1471,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-29",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -2935,18 +2945,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLI",
       "date_et": "2026-12-29",
-      "daily_flow_usd_100m": -0.0,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 302.8277,
-      "pct_of_aum": -0.0,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-29",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -3044,18 +3054,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLRE",
       "date_et": "2026-12-29",
-      "daily_flow_usd_100m": 0.0897,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 87.9179,
-      "pct_of_aum": 0.1021,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-29",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -3148,18 +3158,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "XLY",
       "date_et": "2026-12-29",
-      "daily_flow_usd_100m": -0.3554,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 232.1246,
-      "pct_of_aum": -0.1531,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-29",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -3252,18 +3262,18 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "DIA",
       "date_et": "2026-12-29",
-      "daily_flow_usd_100m": 1.7633,
+      "daily_flow_usd_100m": null,
       "aum_usd_100m": 454.6541,
-      "pct_of_aum": 0.3878,
+      "pct_of_aum": null,
       "flag_over_5pct": false,
       "source": "selfcalc-ssga",
       "as_of_date": "2026-12-29",
-      "status": "live",
+      "status": "unmeasured",
       "daily": [
         {
           "date": "2026-11-30",
@@ -3356,7 +3366,7 @@
           "source": "selfcalc-ssga"
         }
       ],
-      "note": ""
+      "note": "快照日期未前进（今日 2026-12-29 ≤ 上日 2026-12-29），沿用上一日流量，不重复算。；pct 为 null，flag_over_5pct 记 false。"
     },
     {
       "ticker": "IWM",
