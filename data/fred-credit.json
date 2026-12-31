@@ -1,17 +1,7 @@
 {
-  "fetched_at": "2026-12-30T23:11:44Z",
+  "fetched_at": "2026-12-31T08:54:31Z",
   "source_url": "https://api.stlouisfed.org/fred/series/observations?file_type=json（6 档 ICE BofA OAS，api_key 已脱敏）",
   "rows": [
-    {
-      "date": "2023-12-31",
-      "hy": 3.39,
-      "ig": 1.04,
-      "bbb": 1.29,
-      "bb": 2.05,
-      "b": 3.41,
-      "ccc": 9.02,
-      "ccc_minus_b": 5.609999999999999
-    },
     {
       "date": "2024-01-01",
       "hy": null,

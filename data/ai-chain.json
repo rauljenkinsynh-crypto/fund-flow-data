@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T23:11:49Z",
+  "fetched_at": "2026-12-31T08:54:36Z",
   "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",
   "rows": [
     {
@@ -1244,15 +1244,6 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2026-12-14",
-          "company": [
-            "ORACLE CORP  (ORCL, ORCL-PD)  (CIK 0001341439)"
-          ],
-          "accession": null,
-          "title": null
-        },
-        {
-          "form": "8-K",
           "filing_date": "2010-07-15",
           "company": [
             "ORACLE CORP  (ORCL)  (CIK 0001341439)"
@@ -1640,18 +1631,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2007-05-16",
+          "filing_date": "2007-03-01",
           "company": [
-            "AGILE SOFTWARE CORP  (CIK 0001088653)"
+            "HYPERION SOLUTIONS CORP  (CIK 0001001113)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2007-03-01",
+          "filing_date": "2007-05-16",
           "company": [
-            "HYPERION SOLUTIONS CORP  (CIK 0001001113)"
+            "AGILE SOFTWARE CORP  (CIK 0001088653)"
           ],
           "accession": null,
           "title": null
@@ -1775,18 +1766,18 @@
         },
         {
           "form": "8-K",
-          "filing_date": "2021-05-20",
+          "filing_date": "2001-07-11",
           "company": [
-            "OneSpan Inc.  (OSPN)  (CIK 0001044777)"
+            "ACCRUE SOFTWARE INC  (CIK 0001087243)"
           ],
           "accession": null,
           "title": null
         },
         {
           "form": "8-K",
-          "filing_date": "2001-07-11",
+          "filing_date": "2021-05-20",
           "company": [
-            "ACCRUE SOFTWARE INC  (CIK 0001087243)"
+            "OneSpan Inc.  (OSPN)  (CIK 0001044777)"
           ],
           "accession": null,
           "title": null
@@ -1823,6 +1814,15 @@
           "filing_date": "2005-09-12",
           "company": [
             "SIEBEL SYSTEMS INC  (CIK 0001006835)"
+          ],
+          "accession": null,
+          "title": null
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2022-10-26",
+          "company": [
+            "DIGITAL REALTY TRUST, INC.  (DLR, DLR-PJ, DLR-PK, DLR-PL)  (CIK 0001297996)"
           ],
           "accession": null,
           "title": null
