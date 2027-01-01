@@ -12,9 +12,9 @@
     "source": "selfcalc-blackrock"
   },
   "GLD": {
-    "date": "2026-12-30",
-    "shares": 362999999.9991088,
-    "nav": 325.40675219,
+    "date": "2026-12-31",
+    "shares": 362999999.9959719,
+    "nav": 325.21538004,
     "source": "selfcalc-ssga"
   },
   "SPY": {
@@ -54,9 +54,9 @@
     "source": "selfcalc-ssga"
   },
   "SMH": {
-    "date": "2026-12-30",
-    "shares": 132241862.04511261,
-    "nav": 437.35,
+    "date": "2026-12-31",
+    "shares": 129491882.79735506,
+    "nav": 431.1151,
     "source": "selfcalc-vaneck"
   },
   "QQQ": {
@@ -132,15 +132,15 @@
     "source": "selfcalc-ssga"
   },
   "IWM": {
-    "date": "2026-12-29",
-    "shares": 272350000.0,
-    "nav": 265.59263955406715,
+    "date": "2026-12-30",
+    "shares": 271350000.0,
+    "nav": 264.7491202554633,
     "source": "selfcalc-blackrock"
   },
   "IVV": {
-    "date": "2026-12-29",
-    "shares": 1180300000.0,
-    "nav": 739.2024635213008,
+    "date": "2026-12-30",
+    "shares": 1180750000.0,
+    "nav": 734.2515890716918,
     "source": "selfcalc-blackrock"
   },
   "AGG": {
